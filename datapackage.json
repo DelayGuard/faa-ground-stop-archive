@@ -1,0 +1,281 @@
+{
+  "profile": "tabular-data-package",
+  "name": "faa-ground-stops-gdp-archive",
+  "title": "FAA Ground Stop & Ground Delay Program Advisory Archive (2000-present)",
+  "version": "1.0.0",
+  "description": "US domestic airport Ground Stop (GS) and Ground Delay Program (GDP) advisories and deduplicated unique programs parsed from the public FAA ATCSCC Advisory Database (2000-02-24 through 2026-12-25). Compiled by DelayGuard.",
+  "homepage": "https://www.delayguard.ai/data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Matt van Arnhem, DelayGuard",
+      "role": "creator",
+      "email": "info@delayguard.ai",
+      "organization": "DelayGuard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FAA Air Traffic Control System Command Center (ATCSCC) Advisory Database",
+      "path": "https://www.fly.faa.gov/adv/adv_list"
+    }
+  ],
+  "keywords": [
+    "FAA",
+    "ground stop",
+    "ground delay program",
+    "GDP",
+    "ATCSCC",
+    "US flight delays",
+    "aviation",
+    "airports",
+    "DelayGuard"
+  ],
+  "temporal": {
+    "start": "2000-02-24",
+    "end": "2026-12-25"
+  },
+  "resources": [
+    {
+      "name": "faa_ground_stops_gdp_advisories",
+      "path": "faa_ground_stops_gdp_advisories.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 58024912,
+      "rowCount": 189685,
+      "schema": {
+        "primaryKey": "record_id",
+        "fields": [
+          {
+            "name": "record_id",
+            "type": "string"
+          },
+          {
+            "name": "advisory_date",
+            "type": "date"
+          },
+          {
+            "name": "advisory_number",
+            "type": "string"
+          },
+          {
+            "name": "advisory_ref",
+            "type": "string"
+          },
+          {
+            "name": "airport",
+            "type": "string"
+          },
+          {
+            "name": "program_type",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "GS",
+                "GDP"
+              ]
+            }
+          },
+          {
+            "name": "event_kind",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "issue",
+                "update",
+                "extension",
+                "cancel",
+                "proposed"
+              ]
+            }
+          },
+          {
+            "name": "reason",
+            "type": "string"
+          },
+          {
+            "name": "sent_utc",
+            "type": "datetime"
+          },
+          {
+            "name": "start_utc",
+            "type": "datetime"
+          },
+          {
+            "name": "end_utc",
+            "type": "datetime"
+          },
+          {
+            "name": "effective_start_utc",
+            "type": "datetime"
+          },
+          {
+            "name": "effective_end_utc",
+            "type": "datetime"
+          },
+          {
+            "name": "avg_delay_min",
+            "type": "integer"
+          },
+          {
+            "name": "max_delay_min",
+            "type": "integer"
+          },
+          {
+            "name": "rate",
+            "type": "string"
+          },
+          {
+            "name": "until_further_notice",
+            "type": "boolean"
+          },
+          {
+            "name": "ga_only",
+            "type": "boolean"
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "format": "uri"
+          }
+        ]
+      }
+    },
+    {
+      "name": "faa_ground_stops_gdp_advisories_parquet",
+      "path": "faa_ground_stops_gdp_advisories.parquet",
+      "format": "parquet",
+      "mediatype": "application/vnd.apache.parquet",
+      "bytes": 6693524,
+      "rowCount": 189685
+    },
+    {
+      "name": "faa_ground_stops_gdp_programs",
+      "path": "faa_ground_stops_gdp_programs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 8275182,
+      "rowCount": 70182,
+      "schema": {
+        "primaryKey": "program_id",
+        "fields": [
+          {
+            "name": "program_id",
+            "type": "string"
+          },
+          {
+            "name": "airport",
+            "type": "string"
+          },
+          {
+            "name": "program_type",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "GS",
+                "GDP"
+              ]
+            }
+          },
+          {
+            "name": "advisory_date",
+            "type": "date"
+          },
+          {
+            "name": "first_advisory_num",
+            "type": "string"
+          },
+          {
+            "name": "cancel_advisory_num",
+            "type": "string"
+          },
+          {
+            "name": "reason",
+            "type": "string"
+          },
+          {
+            "name": "start_utc",
+            "type": "datetime"
+          },
+          {
+            "name": "end_utc",
+            "type": "datetime"
+          },
+          {
+            "name": "duration_min",
+            "type": "integer"
+          },
+          {
+            "name": "max_avg_delay_min",
+            "type": "integer"
+          },
+          {
+            "name": "max_delay_min",
+            "type": "integer"
+          },
+          {
+            "name": "advisory_count",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "faa_ground_stops_gdp_programs_parquet",
+      "path": "faa_ground_stops_gdp_programs.parquet",
+      "format": "parquet",
+      "mediatype": "application/vnd.apache.parquet",
+      "bytes": 1741869,
+      "rowCount": 70182
+    },
+    {
+      "name": "faa_ground_stops_gdp_by_airport_year",
+      "path": "faa_ground_stops_gdp_by_airport_year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 85607,
+      "rowCount": 2341,
+      "schema": {
+        "primaryKey": [
+          "year",
+          "airport"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "airport",
+            "type": "string"
+          },
+          {
+            "name": "gs_programs",
+            "type": "integer"
+          },
+          {
+            "name": "gdp_programs",
+            "type": "integer"
+          },
+          {
+            "name": "total_programs",
+            "type": "integer"
+          },
+          {
+            "name": "top_reason",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
