@@ -1,6 +1,9 @@
 # FAA Ground Stop & Ground Delay Program Advisory Archive (2000–present)
 
 **Version:** 1.0.0 (25 December 2026). Release: https://github.com/DelayGuard/faa-ground-stop-archive/releases/tag/v1.0.0  
+**Concept DOI (cite all versions):** [10.5281/zenodo.25643611](https://doi.org/10.5281/zenodo.25643611)  
+**Version DOI (v1.0.0):** [10.5281/zenodo.25643612](https://doi.org/10.5281/zenodo.25643612)  
+**Also available at:** [Zenodo](https://zenodo.org/records/25643612) · [GitHub release](https://github.com/DelayGuard/faa-ground-stop-archive/releases/tag/v1.0.0) · [Kaggle](https://www.kaggle.com/datasets/delayguard/faa-ground-stop-and-gdp-archive-2000-present) · [Hugging Face](https://huggingface.co/datasets/delayguard/faa-ground-stop-archive)  
 **Coverage:** February 24, 2000 through December 25, 2026 (9,856 / 9,856 calendar days checked; 0 incomplete days). The previously missing US airport days 2009-11-09 and 2019-09-25 are included. 2009-02-02 has only nationwide TRS ONLY advisories, which are outside the US airport tables.  
 **Scope:** US domestic airports only (341 unique US airports in the advisories table; 330 in the unique-program tables)  
 **Source:** FAA Air Traffic Control System Command Center (ATCSCC) Advisory Database (`https://www.fly.faa.gov/adv/adv_list`)  
@@ -60,7 +63,7 @@ DelayGuard parsed the entire public ATCSCC archive from 2000 through December 25
 
 ## Sample citation
 
-> DelayGuard (2026). *FAA Ground Stop & Ground Delay Program Advisory Archive (2000–2026)*, version 1.0.0. Compiled from the FAA ATCSCC Advisory Database (`fly.faa.gov/adv`). Licensed under CC BY 4.0. Available at https://github.com/DelayGuard/faa-ground-stop-archive/releases/tag/v1.0.0.
+> DelayGuard (2026). *FAA Ground Stop & Ground Delay Program Advisory Archive (2000–2026)*, version 1.0.0. Compiled from the FAA ATCSCC Advisory Database (`fly.faa.gov/adv`). Licensed under CC BY 4.0. Available at https://github.com/DelayGuard/faa-ground-stop-archive/releases/tag/v1.0.0. Concept DOI: https://doi.org/10.5281/zenodo.25643611.
 
 ---
 

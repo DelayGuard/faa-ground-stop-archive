@@ -6,11 +6,16 @@ version: "1.0.0"
 date-released: "2026-12-25"
 repository-code: "https://github.com/DelayGuard/faa-ground-stop-archive"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25643611"
 url: "https://www.delayguard.ai"
 abstract: >-
   US domestic airport Ground Stop and Ground Delay Program advisories, and deduplicated
   unique programs, parsed from the public FAA ATCSCC Advisory Database from 24 February 2000.
   Release: https://github.com/DelayGuard/faa-ground-stop-archive/releases/tag/v1.0.0
+  Concept DOI (cite all versions): 10.5281/zenodo.25643611
+  Version DOI (v1.0.0): 10.5281/zenodo.25643612
+  Kaggle: https://www.kaggle.com/datasets/delayguard/faa-ground-stop-and-gdp-archive-2000-present
+  Hugging Face: https://huggingface.co/datasets/delayguard/faa-ground-stop-archive
 keywords: ["FAA", "ground stop", "ground delay program", "GDP", "ATCSCC", "US flight delays", "aviation", "airports", "DelayGuard"]
 authors:
   - family-names: "van Arnhem"
@@ -22,3 +27,10 @@ references:
     authors:
       - name: "Federal Aviation Administration"
     url: "https://www.fly.faa.gov/adv/adv_list"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25643611
+    description: Concept DOI (cite all versions)
+  - type: doi
+    value: 10.5281/zenodo.25643612
+    description: Version DOI for v1.0.0
