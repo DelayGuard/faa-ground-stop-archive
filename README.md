@@ -1,11 +1,12 @@
-# FAA Ground Stop & Ground Delay Program Advisory Archive (2000–present)
+# FAA Ground Stop & Ground Delay Program Advisory Archive (2000–2026)
 
-**Version:** 1.0.0 (25 December 2026). Release: https://github.com/DelayGuard/faa-ground-stop-archive/releases/tag/v1.0.0  
-**Concept DOI (cite all versions):** [10.5281/zenodo.25643611](https://doi.org/10.5281/zenodo.25643611)  
-**Version DOI (v1.0.0):** [10.5281/zenodo.25643612](https://doi.org/10.5281/zenodo.25643612)  
-**Also available at:** [Zenodo](https://zenodo.org/records/25643612) · [GitHub release](https://github.com/DelayGuard/faa-ground-stop-archive/releases/tag/v1.0.0) · [Kaggle](https://www.kaggle.com/datasets/delayguard/faa-ground-stop-and-gdp-archive-2000-present) · [Hugging Face](https://huggingface.co/datasets/delayguard/faa-ground-stop-archive)  
-**Coverage:** February 24, 2000 through December 25, 2026 (9,856 / 9,856 calendar days checked; 0 incomplete days). The previously missing US airport days 2009-11-09 and 2019-09-25 are included. 2009-02-02 has only nationwide TRS ONLY advisories, which are outside the US airport tables.  
-**Scope:** US domestic airports only (341 unique US airports in the advisories table; 330 in the unique-program tables)  
+**Version:** 1.0.1 (29 December 2026). Release: https://github.com/DelayGuard/faa-ground-stop-archive/releases/tag/v1.0.1  
+**This version replaces 1.0.0, which was incomplete.** See "What changed in 1.0.1" below. Please do not use figures from 1.0.0.  
+**Concept DOI (always points to the newest version):** [10.5281/zenodo.25643611](https://doi.org/10.5281/zenodo.25643611)  
+**Version DOI (v1.0.1):** [10.5281/zenodo.25771332](https://doi.org/10.5281/zenodo.25771332)  
+**Also available at:** [Zenodo](https://zenodo.org/records/25771332) · [GitHub release](https://github.com/DelayGuard/faa-ground-stop-archive/releases/tag/v1.0.1) · [Kaggle](https://www.kaggle.com/datasets/delayguard/faa-ground-stop-and-gdp-archive-2000-present) · [Hugging Face](https://huggingface.co/datasets/delayguard/faa-ground-stop-archive)  
+**Coverage:** February 24, 2000 through December 28, 2026. The FAA's daily list was read for every day in this period.  
+**Scope:** US airports only (295 airports in the advisories table; 293 in the program tables)  
 **Source:** FAA Air Traffic Control System Command Center (ATCSCC) Advisory Database (`https://www.fly.faa.gov/adv/adv_list`)  
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)  
 **Prepared by:** Matt van Arnhem, airline pilot and founder, DelayGuard (`https://www.delayguard.ai`)
@@ -14,56 +15,113 @@
 
 ## Why this dataset exists
 
-The FAA publishes Ground Stop (GS) and Ground Delay Program (GDP) advisories one day at a time as HTML pages on `fly.faa.gov/adv`, with no bulk CSV download and no unique-program grouping. When a single storm hits Newark or LaGuardia, the FAA often issues five to ten consecutive advisories (initial issue, revisions, extensions, and cancellation) for the same disruption.
+The FAA publishes Ground Stop (GS) and Ground Delay Program (GDP) advisories one day at a time as web pages on `fly.faa.gov/adv`, with no bulk CSV download and no grouping by program. When a single storm hits Newark or LaGuardia, the FAA often issues five to ten advisories in a row (first notice, revisions, extensions, cancellation) for the same disruption.
 
-DelayGuard parsed the entire public ATCSCC archive from 2000 through December 25, 2026, filtered to US domestic airports, and collapsed consecutive advisories into **unique Ground Stops and Ground Delay Programs** so journalists, researchers, and aviation analysts can cite accurate event counts, durations, reasons, and delay figures—with every advisory linked back to its original FAA URL.
+DelayGuard collected the public ATCSCC advisories from 2000 through December 28, 2026, kept the US airports, and grouped consecutive advisories into **unique Ground Stops and Ground Delay Programs**, so journalists, researchers and aviation analysts can cite event counts, durations, reasons and delay figures. Every advisory links back to its original FAA page.
 
 ---
 
-## Headline findings (2000–2026, verified 25 Dec 2026, 5:22 PM ET)
+## What changed in 1.0.1
 
-- **70,182 unique FAA traffic-management programs** at 330 US airports (**46,372 Ground Stops** and **23,810 Ground Delay Programs**), deduplicated from **189,685 US airport-level advisories** at 341 US airports.
-- **Most Ground-Stopped US airports (2000–2026):**
-  1. **Newark (EWR):** 4,184 Ground Stops (7,348 total GS + GDP programs — #1 overall)
-  2. **LaGuardia (LGA):** 3,661 Ground Stops (6,051 total)
-  3. **Chicago O'Hare (ORD):** 2,996 Ground Stops (4,871 total)
-  4. **Philadelphia (PHL):** 2,793 Ground Stops (4,375 total)
-  5. **Atlanta (ATL):** 2,463 Ground Stops (3,371 total)
-- **#1 US airport for Ground Delay Programs (2000–2026):** **San Francisco (SFO)** with **3,612** unique GDPs (ahead of EWR's 3,164 and LGA's 2,390); the most common cited reason is low ceilings.
-- **2025 set the 27-year record:** **3,799** unique programs (2,338 GS + 1,461 GDP), surpassing the prior 2007 peak (3,427). **2026 (through Dec 25)** stands at **3,336** unique programs (2,064 GS + 1,272 GDP), already the 4th-highest year since 2000.
-- **Typical duration:** Median Ground Stop lasts **70 minutes** (mean 86.2 min); median Ground Delay Program lasts **319 minutes (~5.3 hours)** (mean 359.6 min), across the 63,878 programs with valid start and end timestamps.
-- **Top cited cause:** `WEATHER / THUNDERSTORMS` (16,724 programs), followed by `WEATHER / LOW CEILINGS` (8,842) and `WEATHER / WIND` (6,891).
+- **Missing advisories added.** Version 1.0.0 missed 35,087 US advisories on 3,227 days. On 1,272 of those days it had no rows at all, although the FAA lists US ground stops or delay programs.
+- **FAA test notices removed.** 976 advisories that belong to FAA test or training programs are out.
+- **Non-airport entries removed.** Airline-wide stops that were filed under an airline code, a few non-US airports, and entries that were not an airport. Nine airport codes with a typing error in the FAA notice are corrected.
+- **Wrong reasons cleared.** 4,304 cancellation notices carried a sentence fragment ("AN ACTIVE AFP COMMENTS") as the reason. That field is now empty.
+- **Three days added:** December 26 to 28, 2026.
+- **The claim that 2025 set the record was wrong and is withdrawn.** 2025 ranks fifth.
+- **Files have clearer names.** The columns are the same as in 1.0.0.
+
+| | 1.0.0 | 1.0.1 |
+|---|---:|---:|
+| Unique programs | 70,182 | 80,957 |
+| Ground Stops | 46,372 | 53,821 |
+| Ground Delay Programs | 23,810 | 27,136 |
+| US advisories | 189,685 | 223,729 |
+
+Details are in `RECONCILIATION.md`. Every removed or corrected notice is listed in `removed_test_notices_and_corrected_airport_codes.csv`.
+
+---
+
+## Headline findings (2000 to December 28, 2026)
+
+- **80,957 unique programs** at 293 US airports: **53,821 Ground Stops** and **27,136 Ground Delay Programs**, from 223,729 US airport advisories.
+- **Airports with the most Ground Stops:**
+  1. **Newark (EWR):** 4,866 (8,525 including Ground Delay Programs, the most of any airport)
+  2. **LaGuardia (LGA):** 4,209 (6,972)
+  3. **Chicago O'Hare (ORD):** 3,537 (5,754)
+  4. **Philadelphia (PHL):** 3,285 (5,115)
+  5. **Atlanta (ATL):** 2,943 (4,027)
+- **Airport with the most Ground Delay Programs:** **San Francisco (SFO)** with **4,164**, ahead of EWR (3,659) and LGA (2,763). The most common stated reason at SFO is low ceilings.
+- **Busiest years:** 2008 (4,013), 2007 (4,006), 2004 (3,884), 2005 (3,840), **2025 (3,776)** and **2026 (3,686 through December 28)**. 2025 and 2026 are the two busiest years since 2008.
+- **Ground Delay Programs:** 2025 (1,440) and 2026 (1,410 through December 28) have the most of any year since 2000.
+- **Typical duration:** the median Ground Stop lasts **70 minutes** (mean 85.8) and the median Ground Delay Program **325 minutes, about 5.4 hours** (mean 363.1), across the 73,403 programs with a usable start and end time.
+- **Most common stated reasons:** `WEATHER / THUNDERSTORMS` (18,962 programs), `WEATHER / LOW CEILINGS` (10,288) and `WEATHER / WIND` (8,015).
+
+| Year | Ground Stops | Ground Delay Programs | Total |
+| --- | ---: | ---: | ---: |
+| 2000 (from 24 Feb) | 2,360 | 940 | 3,300 |
+| 2001 | 2,097 | 876 | 2,973 |
+| 2002 | 1,925 | 615 | 2,540 |
+| 2003 | 2,146 | 808 | 2,954 |
+| 2004 | 2,767 | 1,117 | 3,884 |
+| 2005 | 2,556 | 1,284 | 3,840 |
+| 2006 | 2,288 | 1,228 | 3,516 |
+| 2007 | 2,767 | 1,239 | 4,006 |
+| 2008 | 2,719 | 1,294 | 4,013 |
+| 2009 | 2,211 | 1,130 | 3,341 |
+| 2010 | 1,630 | 866 | 2,496 |
+| 2011 | 1,721 | 926 | 2,647 |
+| 2012 | 1,468 | 818 | 2,286 |
+| 2013 | 1,588 | 989 | 2,577 |
+| 2014 | 1,681 | 1,007 | 2,688 |
+| 2015 | 1,691 | 1,073 | 2,764 |
+| 2016 | 1,624 | 1,105 | 2,729 |
+| 2017 | 1,850 | 1,250 | 3,100 |
+| 2018 | 2,037 | 1,243 | 3,280 |
+| 2019 | 2,234 | 1,258 | 3,492 |
+| 2020 | 598 | 258 | 856 |
+| 2021 | 1,489 | 496 | 1,985 |
+| 2022 | 1,897 | 711 | 2,608 |
+| 2023 | 1,942 | 756 | 2,698 |
+| 2024 | 1,923 | 999 | 2,922 |
+| 2025 | 2,336 | 1,440 | 3,776 |
+| 2026 (to 28 Dec) | 2,276 | 1,410 | 3,686 |
 
 ---
 
 ## Files in this release
 
-| File | Rows | Description |
+| File | Rows | What it holds |
 |---|---:|---|
-| `faa_ground_stops_gdp_programs.csv` / `.parquet` | 70,182 | **Start here.** One row per unique Ground Stop or Ground Delay Program. |
-| `faa_ground_stops_gdp_by_airport_year.csv` | 2,341 | Datawrapper-ready summary by year and US airport. |
-| `faa_ground_stops_gdp_advisories.csv` / `.parquet` | 189,685 | Raw parsed US airport-level advisories (including `proposed` notices and every update/cancel). |
-| `datapackage.json` | — | Frictionless Data descriptor (v1.0.0, CC BY 4.0). |
-| `DATA_DICTIONARY.md` | — | Column definitions, types, units, null handling, and dedupe rule. |
-| `RECONCILIATION.md` | — | Before/after coverage audit, excluded counts, and raw-HTML spot-checks. |
-| `LICENSE` | — | Creative Commons Attribution 4.0 International (CC BY 4.0). |
-| `CITATION.cff` | — | Citation metadata (Citation File Format 1.2.0). |
-| `SHA256SUMS.txt` | — | SHA-256 checksums for every file in the release. |
+| `faa_ground_stops_and_ground_delay_programs_2000_2026.csv` / `.parquet` | 80,957 | **Start here.** One row per unique Ground Stop or Ground Delay Program. |
+| `faa_ground_stops_and_delay_programs_by_airport_and_year_2000_2026.csv` | 2,331 | Number of programs per airport per year. |
+| `faa_ground_stop_and_delay_program_advisories_2000_2026.csv` / `.parquet` | 223,729 | One row per FAA notice per US airport, including proposed programs, updates and cancellations. |
+| `removed_test_notices_and_corrected_airport_codes.csv` | 1,137 | Every notice that was removed or given a corrected airport code, with the reason and the FAA link. |
+| `DATA_DICTIONARY.md` | | Column definitions, units, empty values and the grouping rule. |
+| `RECONCILIATION.md` | | How the data was checked, what was wrong in 1.0.0, and known limits. |
+| `datapackage.json` | | Frictionless Data descriptor. |
+| `CITATION.cff` | | Citation details. |
+| `LICENSE` | | CC BY 4.0. |
+| `SHA256SUMS.txt` | | Checksums for every file. |
 
 ---
 
-## Caveats & methodology notes
+## Caveats
 
-- **Archive start date:** The public FAA ATCSCC online database returns `NO ADVISORIES MATCH` for January 1 – February 23, 2000 (54 days). The earliest published advisory in the database is **February 24, 2000**.
-- **2026 partial-year note:** 2026 covers January 1 through December 25, 2026 (24–25 Dec remain open days that may still receive late-day advisories until closed).
-- **FAA advisory delays vs. DOT/BTS on-time arrivals:** `avg_delay_min` and `max_delay_min` in this dataset are FAA ATCSCC program delay figures at the time of the advisory. They are distinct from the official US Department of Transportation (BTS) on-time definition of a flight arriving 15 or more minutes behind schedule.
-- **US domestic scope:** Canadian (`CYYZ`, `CYUL`, `CYVR`, `CYYC`, `YYZ`), Caribbean/Mexican (`MYNN`, `MMMX`), multi-airport group, ARTCC facility, and nationwide advisories are excluded from these US airport-level tables (exact counts in `RECONCILIATION.md`).
+- **Start of the archive:** the FAA's online database has no advisories for January 1 to February 23, 2000. The first is dated February 24, 2000.
+- **2026 is not complete:** it runs to December 28.
+- **Two empty days at the FAA:** the FAA's own list shows no advisories at all for August 24 and 25, 2025.
+- **FAA delay figures are not airline on-time figures:** `avg_delay_min` and `max_delay_min` are the FAA's program delays when the notice was sent. The US Department of Transportation counts a flight as late when it arrives 15 or more minutes behind schedule.
+- **Stops for one airline at one airport are included** when the FAA issued them for that airport. Stops of one airline's whole network are not.
+- **Older years have gaps in the times:** many programs before 2017 have no usable duration, above all in 2000 to 2003 and in 2006. Durations are most reliable from 2017 on.
+- **US scope:** Canadian, Mexican and Caribbean airports outside the US, multi-airport group notices, air traffic centers and nationwide notices are left out.
+- Not for flight operations.
 
 ---
 
 ## Sample citation
 
-> DelayGuard (2026). *FAA Ground Stop & Ground Delay Program Advisory Archive (2000–2026)*, version 1.0.0. Compiled from the FAA ATCSCC Advisory Database (`fly.faa.gov/adv`). Licensed under CC BY 4.0. Available at https://github.com/DelayGuard/faa-ground-stop-archive/releases/tag/v1.0.0. Concept DOI: https://doi.org/10.5281/zenodo.25643611.
+> DelayGuard (2026). *FAA Ground Stop & Ground Delay Program Advisory Archive (2000–2026)*, version 1.0.1. Compiled from the FAA ATCSCC Advisory Database (`fly.faa.gov/adv`). Licensed under CC BY 4.0. Available at https://github.com/DelayGuard/faa-ground-stop-archive/releases/tag/v1.0.1. Concept DOI: https://doi.org/10.5281/zenodo.25643611.
 
 ---
 

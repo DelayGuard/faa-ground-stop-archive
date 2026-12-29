@@ -1,0 +1,1138 @@
+record_id,action,why,source_url
+atcscc-adv|2000-03-31|014|AND|GS|cancel,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03312000&advn=14
+atcscc-adv|2000-04-12|011|AND|GS|cancel,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04122000&advn=11
+atcscc-adv|2000-04-18|071|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04182000&advn=71
+atcscc-adv|2000-04-18|074|AND|GS|extension,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04182000&advn=74
+atcscc-adv|2000-05-12|108|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05122000&advn=108
+atcscc-adv|2000-05-19|003|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05192000&advn=3
+atcscc-adv|2000-05-19|005|AND|GS|cancel,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05192000&advn=5
+atcscc-adv|2000-05-24|081|CYZ|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05242000&advn=81
+atcscc-adv|2000-06-02|031|DTW|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06022000&advn=31
+atcscc-adv|2000-06-02|033|DTW|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06022000&advn=33
+atcscc-adv|2000-06-09|059|AND|GS|cancel,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06092000&advn=59
+atcscc-adv|2000-06-16|023|RID|GS|issue,airport code corrected to RIC,typing error in the FAA notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06162000&advn=23
+atcscc-adv|2000-06-16|137|AND|GS|cancel,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06162000&advn=137
+atcscc-adv|2000-06-24|023|BNA|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06242000&advn=23
+atcscc-adv|2000-06-25|116|STW|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06252000&advn=116
+atcscc-adv|2000-06-28|058|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06282000&advn=58
+atcscc-adv|2000-07-01|042|TEB|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07012000&advn=42
+atcscc-adv|2000-08-03|159|NEW|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08032000&advn=159
+atcscc-adv|2000-08-11|058|NEW|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08112000&advn=58
+atcscc-adv|2000-08-11|059|NEW|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08112000&advn=59
+atcscc-adv|2000-08-11|069|NEW|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08112000&advn=69
+atcscc-adv|2000-08-11|070|NEW|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08112000&advn=70
+atcscc-adv|2000-09-05|047|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09052000&advn=47
+atcscc-adv|2000-10-04|034|PHS|GS|cancel,airport code corrected to PHX,typing error in the FAA notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10042000&advn=34
+atcscc-adv|2001-04-25|019|BNA|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04252001&advn=19
+atcscc-adv|2001-04-25|020|BNA|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04252001&advn=20
+atcscc-adv|2001-05-18|015|CLE|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05182001&advn=15
+atcscc-adv|2001-06-13|038|MSP|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06132001&advn=38
+atcscc-adv|2001-06-20|117|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06202001&advn=117
+atcscc-adv|2001-07-26|078|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07262001&advn=78
+atcscc-adv|2001-07-27|043|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07272001&advn=43
+atcscc-adv|2001-08-20|048|CZY|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08202001&advn=48
+atcscc-adv|2001-08-20|052|CZY|GS|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08202001&advn=52
+atcscc-adv|2001-08-23|027|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232001&advn=27
+atcscc-adv|2001-08-26|066|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08262001&advn=66
+atcscc-adv|2001-08-26|069|AND|GDP|proposed,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08262001&advn=69
+atcscc-adv|2001-10-22|021|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10222001&advn=21
+atcscc-adv|2001-11-16|002|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11162001&advn=2
+atcscc-adv|2002-05-09|103|DAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05092002&advn=103
+atcscc-adv|2002-07-19|111|BHN|GS|issue,airport code corrected to BHM,typing error in the FAA notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192002&advn=111
+atcscc-adv|2002-12-10|046|CZY|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12102002&advn=46
+atcscc-adv|2003-01-19|028|FTR|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01192003&advn=28
+atcscc-adv|2003-03-18|948|MDW|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03182003&advn=948
+atcscc-adv|2003-05-06|035|CLT|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062003&advn=35
+atcscc-adv|2003-08-27|002|MMX|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08272003&advn=2
+atcscc-adv|2003-08-27|009|MMX|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08272003&advn=9
+atcscc-adv|2004-01-03|067|MJT|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01032004&advn=67
+atcscc-adv|2004-01-04|007|GTJ|GS|cancel,airport code corrected to GJT,typing error in the FAA notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01042004&advn=7
+atcscc-adv|2004-02-04|046|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02042004&advn=46
+atcscc-adv|2004-02-04|050|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02042004&advn=50
+atcscc-adv|2004-05-01|042|MEM|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05012004&advn=42
+atcscc-adv|2004-05-01|043|MEM|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05012004&advn=43
+atcscc-adv|2004-05-11|091|DAL|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05112004&advn=91
+atcscc-adv|2005-04-29|034|CZY|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04292005&advn=34
+atcscc-adv|2005-09-26|031|CZY|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09262005&advn=31
+atcscc-adv|2005-10-11|039|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10112005&advn=39
+atcscc-adv|2005-10-11|040|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10112005&advn=40
+atcscc-adv|2005-10-11|041|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10112005&advn=41
+atcscc-adv|2005-10-11|042|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10112005&advn=42
+atcscc-adv|2006-01-03|075|SEA|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01032006&advn=75
+atcscc-adv|2006-01-03|076|SEA|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01032006&advn=76
+atcscc-adv|2006-02-21|044|SFO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02212006&advn=44
+atcscc-adv|2006-02-21|047|SFO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02212006&advn=47
+atcscc-adv|2006-02-22|036|SFO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02222006&advn=36
+atcscc-adv|2006-02-22|040|SFO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02222006&advn=40
+atcscc-adv|2006-02-22|044|SFO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02222006&advn=44
+atcscc-adv|2006-02-22|051|SFO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02222006&advn=51
+atcscc-adv|2006-02-22|056|SFO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02222006&advn=56
+atcscc-adv|2006-02-24|035|SFO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02242006&advn=35
+atcscc-adv|2006-02-24|036|SFO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02242006&advn=36
+atcscc-adv|2006-04-02|086|IAD|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04022006&advn=86
+atcscc-adv|2006-05-11|044|SFO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05112006&advn=44
+atcscc-adv|2006-05-11|052|SFO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05112006&advn=52
+atcscc-adv|2006-05-11|054|SFO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05112006&advn=54
+atcscc-adv|2006-05-11|055|SFO|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05112006&advn=55
+atcscc-adv|2006-05-11|056|SFO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05112006&advn=56
+atcscc-adv|2006-05-11|059|SFO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05112006&advn=59
+atcscc-adv|2006-05-11|060|SFO|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05112006&advn=60
+atcscc-adv|2006-05-11|063|SFO|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05112006&advn=63
+atcscc-adv|2006-06-13|045|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06132006&advn=45
+atcscc-adv|2006-06-13|046|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06132006&advn=46
+atcscc-adv|2006-06-13|047|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06132006&advn=47
+atcscc-adv|2006-06-14|024|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06142006&advn=24
+atcscc-adv|2006-06-14|028|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06142006&advn=28
+atcscc-adv|2006-06-15|023|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06152006&advn=23
+atcscc-adv|2006-06-15|024|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06152006&advn=24
+atcscc-adv|2006-06-15|025|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06152006&advn=25
+atcscc-adv|2006-06-29|018|NAV|GS|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06292006&advn=18
+atcscc-adv|2006-09-08|058|NAV|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09082006&advn=58
+atcscc-adv|2006-09-08|059|NAV|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09082006&advn=59
+atcscc-adv|2006-09-08|063|NAV|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09082006&advn=63
+atcscc-adv|2006-09-09|004|NAV|GDP|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09092006&advn=4
+atcscc-adv|2006-10-11|011|NAV|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10112006&advn=11
+atcscc-adv|2006-10-18|002|NAV|GS|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10182006&advn=2
+atcscc-adv|2006-11-25|023|CYZ|GS|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11252006&advn=23
+atcscc-adv|2007-01-19|072|UAL|GS|cancel,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01192007&advn=72
+atcscc-adv|2007-01-31|030|NAV|GDP|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312007&advn=30
+atcscc-adv|2007-01-31|031|NAV|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312007&advn=31
+atcscc-adv|2007-02-12|058|DEV|GS|issue,airport code corrected to DEN,typing error in the FAA notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02122007&advn=58
+atcscc-adv|2007-02-14|082|NAV|GS|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02142007&advn=82
+atcscc-adv|2007-05-02|071|AUS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05022007&advn=71
+atcscc-adv|2007-05-02|079|AUS|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05022007&advn=79
+atcscc-adv|2007-05-02|082|AUS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05022007&advn=82
+atcscc-adv|2007-06-05|067|NAV|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06052007&advn=67
+atcscc-adv|2007-06-20|058|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06202007&advn=58
+atcscc-adv|2007-06-20|059|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06202007&advn=59
+atcscc-adv|2007-06-20|072|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06202007&advn=72
+atcscc-adv|2007-06-20|075|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06202007&advn=75
+atcscc-adv|2007-06-20|077|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06202007&advn=77
+atcscc-adv|2007-07-31|038|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07312007&advn=38
+atcscc-adv|2007-07-31|040|DAY|GDP|issue,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07312007&advn=40
+atcscc-adv|2007-07-31|043|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07312007&advn=43
+atcscc-adv|2007-08-08|034|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08082007&advn=34
+atcscc-adv|2007-08-21|042|CAE|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08212007&advn=42
+atcscc-adv|2007-08-21|045|CAE|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08212007&advn=45
+atcscc-adv|2007-08-21|046|CAE|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08212007&advn=46
+atcscc-adv|2007-10-01|036|ARR|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10012007&advn=36
+atcscc-adv|2007-10-01|037|ARR|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10012007&advn=37
+atcscc-adv|2007-10-01|039|ARR|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10012007&advn=39
+atcscc-adv|2007-10-03|021|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10032007&advn=21
+atcscc-adv|2007-10-03|027|CHS|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10032007&advn=27
+atcscc-adv|2007-10-03|029|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10032007&advn=29
+atcscc-adv|2007-10-03|031|CHS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10032007&advn=31
+atcscc-adv|2008-04-07|033|BHN|GS|issue,airport code corrected to BHM,typing error in the FAA notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04072008&advn=33
+atcscc-adv|2008-04-07|051|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04072008&advn=51
+atcscc-adv|2008-04-07|055|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04072008&advn=55
+atcscc-adv|2008-04-07|059|CHS|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04072008&advn=59
+atcscc-adv|2008-04-07|060|CHS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04072008&advn=60
+atcscc-adv|2008-05-21|051|NAV|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05212008&advn=51
+atcscc-adv|2008-06-04|023|SHV|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042008&advn=23
+atcscc-adv|2008-06-04|024|SHV|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042008&advn=24
+atcscc-adv|2008-06-04|025|SHV|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042008&advn=25
+atcscc-adv|2008-06-04|026|SHV|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042008&advn=26
+atcscc-adv|2008-07-20|070|NAV|GDP|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07202008&advn=70
+atcscc-adv|2008-10-02|035|NAV|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10022008&advn=35
+atcscc-adv|2008-10-24|004|BFI|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10242008&advn=4
+atcscc-adv|2008-10-24|005|BFI|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10242008&advn=5
+atcscc-adv|2008-10-28|025|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10282008&advn=25
+atcscc-adv|2008-10-28|029|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10282008&advn=29
+atcscc-adv|2008-10-28|038|CHS|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10282008&advn=38
+atcscc-adv|2008-10-28|042|CHS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10282008&advn=42
+atcscc-adv|2008-10-29|016|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10292008&advn=16
+atcscc-adv|2008-10-29|020|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10292008&advn=20
+atcscc-adv|2008-10-29|022|CHS|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10292008&advn=22
+atcscc-adv|2008-10-29|023|CHS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10292008&advn=23
+atcscc-adv|2009-01-18|037|NAV|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01182009&advn=37
+atcscc-adv|2009-05-05|042|CHS|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052009&advn=42
+atcscc-adv|2009-05-05|043|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052009&advn=43
+atcscc-adv|2009-05-05|047|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052009&advn=47
+atcscc-adv|2009-05-05|050|CHS|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052009&advn=50
+atcscc-adv|2009-05-05|051|CHS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052009&advn=51
+atcscc-adv|2009-05-26|028|CHS|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05262009&advn=28
+atcscc-adv|2009-05-26|029|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05262009&advn=29
+atcscc-adv|2009-05-26|034|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05262009&advn=34
+atcscc-adv|2009-05-26|041|CHS|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05262009&advn=41
+atcscc-adv|2009-05-26|042|CHS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05262009&advn=42
+atcscc-adv|2009-06-23|009|SLC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06232009&advn=9
+atcscc-adv|2009-09-10|010|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09102009&advn=10
+atcscc-adv|2009-09-10|011|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09102009&advn=11
+atcscc-adv|2009-09-10|014|CHS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09102009&advn=14
+atcscc-adv|2010-02-14|005|MEM|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02142010&advn=5
+atcscc-adv|2010-02-14|008|MEM|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02142010&advn=8
+atcscc-adv|2010-02-14|009|MEM|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02142010&advn=9
+atcscc-adv|2010-02-26|049|JBU|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02262010&advn=49
+atcscc-adv|2010-02-26|054|JBU|GS|cancel,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02262010&advn=54
+atcscc-adv|2010-07-15|023|BNA|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07152010&advn=23
+atcscc-adv|2010-07-31|025|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07312010&advn=25
+atcscc-adv|2010-07-31|028|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07312010&advn=28
+atcscc-adv|2010-07-31|031|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07312010&advn=31
+atcscc-adv|2010-08-01|012|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08012010&advn=12
+atcscc-adv|2010-08-01|013|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08012010&advn=13
+atcscc-adv|2010-08-01|020|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08012010&advn=20
+atcscc-adv|2010-08-22|011|STL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08222010&advn=11
+atcscc-adv|2010-08-22|012|STL|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08222010&advn=12
+atcscc-adv|2010-09-01|032|COS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09012010&advn=32
+atcscc-adv|2010-09-01|033|COS|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09012010&advn=33
+atcscc-adv|2010-09-01|034|COS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09012010&advn=34
+atcscc-adv|2010-09-01|039|DEN|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09012010&advn=39
+atcscc-adv|2010-09-01|042|DEN|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09012010&advn=42
+atcscc-adv|2010-09-10|013|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09102010&advn=13
+atcscc-adv|2010-09-10|016|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09102010&advn=16
+atcscc-adv|2010-09-10|017|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09102010&advn=17
+atcscc-adv|2010-10-20|033|NAV|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10202010&advn=33
+atcscc-adv|2010-12-09|026|SAV|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12092010&advn=26
+atcscc-adv|2010-12-09|029|SAV|GDP|issue,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12092010&advn=29
+atcscc-adv|2010-12-09|030|SAV|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12092010&advn=30
+atcscc-adv|2010-12-09|034|BIL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12092010&advn=34
+atcscc-adv|2010-12-09|035|BIL|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12092010&advn=35
+atcscc-adv|2011-01-11|019|TUL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01112011&advn=19
+atcscc-adv|2011-01-11|024|TUL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01112011&advn=24
+atcscc-adv|2011-01-11|027|TUL|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01112011&advn=27
+atcscc-adv|2011-01-11|034|JAX|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01112011&advn=34
+atcscc-adv|2011-01-11|036|JAX|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01112011&advn=36
+atcscc-adv|2011-01-11|037|JAX|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01112011&advn=37
+atcscc-adv|2011-01-11|039|JAX|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01112011&advn=39
+atcscc-adv|2011-01-13|019|JAX|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01132011&advn=19
+atcscc-adv|2011-01-13|021|JAX|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01132011&advn=21
+atcscc-adv|2011-01-18|048|JAX|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01182011&advn=48
+atcscc-adv|2011-01-18|057|CAE|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01182011&advn=57
+atcscc-adv|2011-01-18|061|JAX|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01182011&advn=61
+atcscc-adv|2011-01-20|013|JAX|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=13
+atcscc-adv|2011-01-20|015|JAX|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=15
+atcscc-adv|2011-01-20|016|TUL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=16
+atcscc-adv|2011-01-20|017|TUL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=17
+atcscc-adv|2011-01-20|018|SAV|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=18
+atcscc-adv|2011-01-20|019|SAV|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=19
+atcscc-adv|2011-01-20|021|CAE|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=21
+atcscc-adv|2011-01-20|022|CAE|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=22
+atcscc-adv|2011-01-20|025|JAX|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=25
+atcscc-adv|2011-01-20|026|TUL|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=26
+atcscc-adv|2011-01-20|027|SAV|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=27
+atcscc-adv|2011-01-20|028|CAE|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=28
+atcscc-adv|2011-01-20|029|CAE|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=29
+atcscc-adv|2011-01-20|030|CAE|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=30
+atcscc-adv|2011-01-20|032|SAV|GDP|issue,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=32
+atcscc-adv|2011-01-20|034|TUL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=34
+atcscc-adv|2011-01-20|035|TUL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=35
+atcscc-adv|2011-01-20|037|SAV|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=37
+atcscc-adv|2011-01-20|038|TUL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=38
+atcscc-adv|2011-01-20|041|SAV|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=41
+atcscc-adv|2011-01-20|042|TUL|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01202011&advn=42
+atcscc-adv|2011-01-22|020|ACY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01222011&advn=20
+atcscc-adv|2011-01-22|024|ACY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01222011&advn=24
+atcscc-adv|2011-02-03|022|JAX|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02032011&advn=22
+atcscc-adv|2011-02-03|023|JAX|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02032011&advn=23
+atcscc-adv|2011-02-15|021|SLN|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02152011&advn=21
+atcscc-adv|2011-02-15|027|BHM|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02152011&advn=27
+atcscc-adv|2011-02-15|029|SLN|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02152011&advn=29
+atcscc-adv|2011-02-15|030|BHM|GDP|issue,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02152011&advn=30
+atcscc-adv|2011-02-15|033|BHM|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02152011&advn=33
+atcscc-adv|2011-02-25|018|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02252011&advn=18
+atcscc-adv|2011-02-25|022|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02252011&advn=22
+atcscc-adv|2011-02-25|024|CHS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02252011&advn=24
+atcscc-adv|2011-03-01|025|CVG|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03012011&advn=25
+atcscc-adv|2011-03-01|027|CVG|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03012011&advn=27
+atcscc-adv|2011-03-11|040|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03112011&advn=40
+atcscc-adv|2011-03-11|045|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03112011&advn=45
+atcscc-adv|2011-03-11|048|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03112011&advn=48
+atcscc-adv|2011-03-15|019|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03152011&advn=19
+atcscc-adv|2011-03-15|023|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03152011&advn=23
+atcscc-adv|2011-03-21|042|NAV|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03212011&advn=42
+atcscc-adv|2011-03-24|059|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03242011&advn=59
+atcscc-adv|2011-03-24|061|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03242011&advn=61
+atcscc-adv|2011-04-19|034|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04192011&advn=34
+atcscc-adv|2011-04-19|041|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04192011&advn=41
+atcscc-adv|2011-04-19|043|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04192011&advn=43
+atcscc-adv|2011-05-12|016|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05122011&advn=16
+atcscc-adv|2011-05-12|017|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05122011&advn=17
+atcscc-adv|2011-05-12|018|RIC|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05122011&advn=18
+atcscc-adv|2011-05-20|049|NAV|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05202011&advn=49
+atcscc-adv|2011-05-30|005|CZY|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05302011&advn=5
+atcscc-adv|2011-06-04|006|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042011&advn=6
+atcscc-adv|2011-06-04|007|RIC|GDP|issue,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042011&advn=7
+atcscc-adv|2011-06-04|008|RIC|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042011&advn=8
+atcscc-adv|2011-06-04|034|STL|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042011&advn=34
+atcscc-adv|2011-06-04|038|STL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042011&advn=38
+atcscc-adv|2011-06-04|039|STL|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042011&advn=39
+atcscc-adv|2011-06-07|039|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06072011&advn=39
+atcscc-adv|2011-06-07|041|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06072011&advn=41
+atcscc-adv|2011-06-16|027|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06162011&advn=27
+atcscc-adv|2011-06-16|029|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06162011&advn=29
+atcscc-adv|2011-06-16|030|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06162011&advn=30
+atcscc-adv|2011-06-18|006|UAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06182011&advn=6
+atcscc-adv|2011-07-20|025|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07202011&advn=25
+atcscc-adv|2011-07-20|026|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07202011&advn=26
+atcscc-adv|2011-07-20|027|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07202011&advn=27
+atcscc-adv|2011-08-26|035|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08262011&advn=35
+atcscc-adv|2011-08-26|040|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08262011&advn=40
+atcscc-adv|2011-08-26|041|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08262011&advn=41
+atcscc-adv|2011-09-08|020|STC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09082011&advn=20
+atcscc-adv|2011-09-08|021|STC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09082011&advn=21
+atcscc-adv|2011-09-08|022|STC|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09082011&advn=22
+atcscc-adv|2011-09-15|036|SUS|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09152011&advn=36
+atcscc-adv|2011-09-15|037|TPA|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09152011&advn=37
+atcscc-adv|2011-09-15|038|TPA|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09152011&advn=38
+atcscc-adv|2011-09-15|039|SUS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09152011&advn=39
+atcscc-adv|2011-09-15|040|SUS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09152011&advn=40
+atcscc-adv|2011-09-23|008|STC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09232011&advn=8
+atcscc-adv|2011-09-23|009|STC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09232011&advn=9
+atcscc-adv|2011-09-23|010|STC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09232011&advn=10
+atcscc-adv|2011-09-23|011|STC|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09232011&advn=11
+atcscc-adv|2011-09-30|026|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09302011&advn=26
+atcscc-adv|2011-09-30|027|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09302011&advn=27
+atcscc-adv|2011-09-30|029|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09302011&advn=29
+atcscc-adv|2011-09-30|030|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09302011&advn=30
+atcscc-adv|2011-10-04|005|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10042011&advn=5
+atcscc-adv|2011-10-04|006|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10042011&advn=6
+atcscc-adv|2011-10-04|007|RIC|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10042011&advn=7
+atcscc-adv|2011-10-04|008|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10042011&advn=8
+atcscc-adv|2011-10-04|009|RIC|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10042011&advn=9
+atcscc-adv|2011-11-01|010|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11012011&advn=10
+atcscc-adv|2011-11-01|011|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11012011&advn=11
+atcscc-adv|2011-11-01|012|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11012011&advn=12
+atcscc-adv|2011-11-05|010|EWR|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11052011&advn=10
+atcscc-adv|2011-11-05|011|EWR|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11052011&advn=11
+atcscc-adv|2011-11-23|028|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11232011&advn=28
+atcscc-adv|2011-11-23|030|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11232011&advn=30
+atcscc-adv|2011-11-23|031|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11232011&advn=31
+atcscc-adv|2012-02-03|023|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02032012&advn=23
+atcscc-adv|2012-02-03|024|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02032012&advn=24
+atcscc-adv|2012-02-03|026|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02032012&advn=26
+atcscc-adv|2012-02-23|039|NAV|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02232012&advn=39
+atcscc-adv|2012-02-25|007|CTL|GDP|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02252012&advn=7
+atcscc-adv|2012-03-05|018|SMF|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03052012&advn=18
+atcscc-adv|2012-03-05|019|SMF|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03052012&advn=19
+atcscc-adv|2012-04-13|033|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04132012&advn=33
+atcscc-adv|2012-04-13|036|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04132012&advn=36
+atcscc-adv|2012-04-13|038|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04132012&advn=38
+atcscc-adv|2012-04-24|013|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04242012&advn=13
+atcscc-adv|2012-04-24|014|RIC|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04242012&advn=14
+atcscc-adv|2012-04-24|015|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04242012&advn=15
+atcscc-adv|2012-04-24|016|RIC|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04242012&advn=16
+atcscc-adv|2012-05-06|007|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062012&advn=7
+atcscc-adv|2012-05-06|009|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062012&advn=9
+atcscc-adv|2012-05-06|010|PWK|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062012&advn=10
+atcscc-adv|2012-05-06|012|PWK|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062012&advn=12
+atcscc-adv|2012-05-06|023|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062012&advn=23
+atcscc-adv|2012-06-08|021|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06082012&advn=21
+atcscc-adv|2012-06-08|022|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06082012&advn=22
+atcscc-adv|2012-06-08|023|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06082012&advn=23
+atcscc-adv|2012-07-31|026|BOI|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07312012&advn=26
+atcscc-adv|2012-07-31|030|BOI|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07312012&advn=30
+atcscc-adv|2012-07-31|033|BOI|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07312012&advn=33
+atcscc-adv|2012-08-21|023|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08212012&advn=23
+atcscc-adv|2012-08-21|028|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08212012&advn=28
+atcscc-adv|2012-08-21|029|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08212012&advn=29
+atcscc-adv|2012-08-30|019|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08302012&advn=19
+atcscc-adv|2012-08-30|020|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08302012&advn=20
+atcscc-adv|2012-08-30|022|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08302012&advn=22
+atcscc-adv|2012-09-26|015|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09262012&advn=15
+atcscc-adv|2012-09-26|016|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09262012&advn=16
+atcscc-adv|2012-09-26|018|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09262012&advn=18
+atcscc-adv|2012-11-07|018|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11072012&advn=18
+atcscc-adv|2012-11-07|020|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11072012&advn=20
+atcscc-adv|2012-11-07|022|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11072012&advn=22
+atcscc-adv|2012-11-08|016|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11082012&advn=16
+atcscc-adv|2012-11-08|017|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11082012&advn=17
+atcscc-adv|2012-11-12|006|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11122012&advn=6
+atcscc-adv|2012-11-12|007|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11122012&advn=7
+atcscc-adv|2012-11-12|008|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11122012&advn=8
+atcscc-adv|2012-11-12|009|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11122012&advn=9
+atcscc-adv|2012-11-13|006|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11132012&advn=6
+atcscc-adv|2012-11-13|007|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11132012&advn=7
+atcscc-adv|2012-12-05|020|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12052012&advn=20
+atcscc-adv|2012-12-05|022|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12052012&advn=22
+atcscc-adv|2012-12-05|023|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12052012&advn=23
+atcscc-adv|2013-01-09|012|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01092013&advn=12
+atcscc-adv|2013-01-09|013|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01092013&advn=13
+atcscc-adv|2013-01-09|015|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01092013&advn=15
+atcscc-adv|2013-01-10|049|CZY|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01102013&advn=49
+atcscc-adv|2013-01-12|019|CTL|GS|issue,airport code corrected to CLT,typing error in the FAA notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01122013&advn=19
+atcscc-adv|2013-02-06|018|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02062013&advn=18
+atcscc-adv|2013-02-06|020|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02062013&advn=20
+atcscc-adv|2013-02-06|022|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02062013&advn=22
+atcscc-adv|2013-03-03|025|CZV|GS|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03032013&advn=25
+atcscc-adv|2013-03-14|014|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03142013&advn=14
+atcscc-adv|2013-03-14|018|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03142013&advn=18
+atcscc-adv|2013-03-14|019|RIC|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03142013&advn=19
+atcscc-adv|2013-04-03|016|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04032013&advn=16
+atcscc-adv|2013-04-03|017|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04032013&advn=17
+atcscc-adv|2013-04-03|018|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04032013&advn=18
+atcscc-adv|2013-05-08|024|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05082013&advn=24
+atcscc-adv|2013-05-08|025|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05082013&advn=25
+atcscc-adv|2013-05-08|028|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05082013&advn=28
+atcscc-adv|2013-05-23|090|NAV|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05232013&advn=90
+atcscc-adv|2013-06-05|017|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06052013&advn=17
+atcscc-adv|2013-06-05|019|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06052013&advn=19
+atcscc-adv|2013-06-05|020|EOF|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06052013&advn=20
+atcscc-adv|2013-06-13|182|CZY|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06132013&advn=182
+atcscc-adv|2013-07-02|020|FLG|GS|cancel,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07022013&advn=20
+atcscc-adv|2013-07-10|034|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07102013&advn=34
+atcscc-adv|2013-07-10|039|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07102013&advn=39
+atcscc-adv|2013-07-10|040|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07102013&advn=40
+atcscc-adv|2013-07-10|042|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07102013&advn=42
+atcscc-adv|2013-08-07|038|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072013&advn=38
+atcscc-adv|2013-08-07|040|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072013&advn=40
+atcscc-adv|2013-08-07|041|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072013&advn=41
+atcscc-adv|2013-08-07|042|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072013&advn=42
+atcscc-adv|2013-09-11|021|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09112013&advn=21
+atcscc-adv|2013-09-11|023|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09112013&advn=23
+atcscc-adv|2013-09-11|024|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09112013&advn=24
+atcscc-adv|2013-11-06|013|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11062013&advn=13
+atcscc-adv|2013-11-06|014|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11062013&advn=14
+atcscc-adv|2013-11-06|016|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11062013&advn=16
+atcscc-adv|2013-11-17|002|LAS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11172013&advn=2
+atcscc-adv|2013-11-17|003|LAS|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11172013&advn=3
+atcscc-adv|2013-11-21|008|RFD|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11212013&advn=8
+atcscc-adv|2013-11-21|009|RFD|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11212013&advn=9
+atcscc-adv|2013-12-03|014|RFD|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12032013&advn=14
+atcscc-adv|2013-12-03|015|RFD|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12032013&advn=15
+atcscc-adv|2013-12-08|006|PHX|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12082013&advn=6
+atcscc-adv|2013-12-08|007|PHX|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12082013&advn=7
+atcscc-adv|2013-12-17|019|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12172013&advn=19
+atcscc-adv|2013-12-17|021|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12172013&advn=21
+atcscc-adv|2013-12-17|023|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12172013&advn=23
+atcscc-adv|2013-12-17|027|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12172013&advn=27
+atcscc-adv|2013-12-17|029|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12172013&advn=29
+atcscc-adv|2014-01-03|055|GJS|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01032014&advn=55
+atcscc-adv|2014-01-03|063|GJS|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01032014&advn=63
+atcscc-adv|2014-01-03|067|GJS|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01032014&advn=67
+atcscc-adv|2014-01-06|006|CZY|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01062014&advn=6
+atcscc-adv|2014-01-15|028|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01152014&advn=28
+atcscc-adv|2014-01-15|030|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01152014&advn=30
+atcscc-adv|2014-01-15|031|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01152014&advn=31
+atcscc-adv|2014-01-17|014|EYW|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01172014&advn=14
+atcscc-adv|2014-01-17|015|EYW|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01172014&advn=15
+atcscc-adv|2014-02-12|016|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02122014&advn=16
+atcscc-adv|2014-02-12|017|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02122014&advn=17
+atcscc-adv|2014-02-12|018|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02122014&advn=18
+atcscc-adv|2014-02-12|020|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02122014&advn=20
+atcscc-adv|2014-03-05|005|COS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03052014&advn=5
+atcscc-adv|2014-03-05|006|COS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03052014&advn=6
+atcscc-adv|2014-03-05|008|COS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03052014&advn=8
+atcscc-adv|2014-03-05|010|COS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03052014&advn=10
+atcscc-adv|2014-03-11|004|COS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03112014&advn=4
+atcscc-adv|2014-03-11|005|COS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03112014&advn=5
+atcscc-adv|2014-03-13|027|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03132014&advn=27
+atcscc-adv|2014-03-13|028|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03132014&advn=28
+atcscc-adv|2014-03-22|005|BNA|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03222014&advn=5
+atcscc-adv|2014-03-22|006|BNA|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03222014&advn=6
+atcscc-adv|2014-04-03|092|NAV|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04032014&advn=92
+atcscc-adv|2014-04-09|018|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04092014&advn=18
+atcscc-adv|2014-04-09|019|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04092014&advn=19
+atcscc-adv|2014-05-06|024|GJS|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062014&advn=24
+atcscc-adv|2014-05-14|031|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05142014&advn=31
+atcscc-adv|2014-05-14|034|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05142014&advn=34
+atcscc-adv|2014-05-14|035|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05142014&advn=35
+atcscc-adv|2014-06-11|030|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06112014&advn=30
+atcscc-adv|2014-06-11|031|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06112014&advn=31
+atcscc-adv|2014-06-11|032|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06112014&advn=32
+atcscc-adv|2014-07-09|056|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07092014&advn=56
+atcscc-adv|2014-07-09|058|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07092014&advn=58
+atcscc-adv|2014-07-09|059|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07092014&advn=59
+atcscc-adv|2014-08-07|024|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072014&advn=24
+atcscc-adv|2014-08-07|025|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072014&advn=25
+atcscc-adv|2014-08-07|026|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072014&advn=26
+atcscc-adv|2014-09-11|025|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09112014&advn=25
+atcscc-adv|2014-09-11|028|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09112014&advn=28
+atcscc-adv|2014-10-09|061|BHM|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10092014&advn=61
+atcscc-adv|2014-10-09|062|BHM|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10092014&advn=62
+atcscc-adv|2014-10-09|063|BHM|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10092014&advn=63
+atcscc-adv|2014-10-21|007|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10212014&advn=7
+atcscc-adv|2014-10-21|008|RIC|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10212014&advn=8
+atcscc-adv|2014-10-21|011|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10212014&advn=11
+atcscc-adv|2014-10-21|012|RIC|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10212014&advn=12
+atcscc-adv|2014-10-28|004|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10282014&advn=4
+atcscc-adv|2014-10-28|005|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10282014&advn=5
+atcscc-adv|2014-10-28|006|RIC|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10282014&advn=6
+atcscc-adv|2014-10-28|011|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10282014&advn=11
+atcscc-adv|2014-10-28|012|RIC|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10282014&advn=12
+atcscc-adv|2014-11-08|006|RIC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11082014&advn=6
+atcscc-adv|2014-11-08|008|RIC|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11082014&advn=8
+atcscc-adv|2014-11-12|031|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11122014&advn=31
+atcscc-adv|2014-11-12|032|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11122014&advn=32
+atcscc-adv|2014-12-04|024|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12042014&advn=24
+atcscc-adv|2014-12-04|025|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12042014&advn=25
+atcscc-adv|2014-12-04|026|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12042014&advn=26
+atcscc-adv|2015-01-13|031|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01132015&advn=31
+atcscc-adv|2015-01-13|032|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01132015&advn=32
+atcscc-adv|2015-01-13|033|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01132015&advn=33
+atcscc-adv|2015-02-02|036|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02022015&advn=36
+atcscc-adv|2015-02-02|037|DAY|GS|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02022015&advn=37
+atcscc-adv|2015-02-04|028|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02042015&advn=28
+atcscc-adv|2015-02-04|030|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02042015&advn=30
+atcscc-adv|2015-02-04|031|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02042015&advn=31
+atcscc-adv|2015-03-11|007|COS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03112015&advn=7
+atcscc-adv|2015-03-11|008|COS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03112015&advn=8
+atcscc-adv|2015-03-11|009|COS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03112015&advn=9
+atcscc-adv|2015-03-12|025|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03122015&advn=25
+atcscc-adv|2015-03-12|035|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03122015&advn=35
+atcscc-adv|2015-03-17|013|COS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03172015&advn=13
+atcscc-adv|2015-03-17|014|COS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03172015&advn=14
+atcscc-adv|2015-03-29|011|COS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03292015&advn=11
+atcscc-adv|2015-03-29|013|COS|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03292015&advn=13
+atcscc-adv|2015-03-29|015|COS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03292015&advn=15
+atcscc-adv|2015-03-29|017|COS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03292015&advn=17
+atcscc-adv|2015-03-29|019|COS|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03292015&advn=19
+atcscc-adv|2015-04-07|041|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04072015&advn=41
+atcscc-adv|2015-04-07|042|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04072015&advn=42
+atcscc-adv|2015-04-15|009|LGA|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152015&advn=9
+atcscc-adv|2015-05-05|029|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052015&advn=29
+atcscc-adv|2015-05-05|031|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052015&advn=31
+atcscc-adv|2015-05-05|033|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052015&advn=33
+atcscc-adv|2015-05-07|072|CZU|GS|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05072015&advn=72
+atcscc-adv|2015-06-09|061|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06092015&advn=61
+atcscc-adv|2015-06-09|062|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06092015&advn=62
+atcscc-adv|2015-07-01|040|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07012015&advn=40
+atcscc-adv|2015-07-01|042|CHS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07012015&advn=42
+atcscc-adv|2015-07-01|044|CHS|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07012015&advn=44
+atcscc-adv|2015-08-05|032|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08052015&advn=32
+atcscc-adv|2015-08-05|033|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08052015&advn=33
+atcscc-adv|2015-08-05|034|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08052015&advn=34
+atcscc-adv|2015-08-11|171|FFT|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08112015&advn=171
+atcscc-adv|2015-09-02|028|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09022015&advn=28
+atcscc-adv|2015-09-02|031|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09022015&advn=31
+atcscc-adv|2015-09-02|033|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09022015&advn=33
+atcscc-adv|2015-10-07|024|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10072015&advn=24
+atcscc-adv|2015-10-07|026|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10072015&advn=26
+atcscc-adv|2015-10-07|028|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10072015&advn=28
+atcscc-adv|2015-11-03|036|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11032015&advn=36
+atcscc-adv|2015-11-03|039|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11032015&advn=39
+atcscc-adv|2015-12-02|034|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12022015&advn=34
+atcscc-adv|2015-12-02|035|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12022015&advn=35
+atcscc-adv|2016-01-05|024|MSY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01052016&advn=24
+atcscc-adv|2016-01-05|025|MSY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01052016&advn=25
+atcscc-adv|2016-01-05|027|MSY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01052016&advn=27
+atcscc-adv|2016-01-05|028|MSY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01052016&advn=28
+atcscc-adv|2016-01-06|011|MSY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01062016&advn=11
+atcscc-adv|2016-01-06|012|MSY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01062016&advn=12
+atcscc-adv|2016-01-12|018|CVY|GDP|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01122016&advn=18
+atcscc-adv|2016-01-13|021|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01132016&advn=21
+atcscc-adv|2016-01-13|022|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01132016&advn=22
+atcscc-adv|2016-01-13|024|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01132016&advn=24
+atcscc-adv|2016-01-19|011|MSY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01192016&advn=11
+atcscc-adv|2016-01-19|012|MSY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01192016&advn=12
+atcscc-adv|2016-01-30|032|SDF|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01302016&advn=32
+atcscc-adv|2016-01-30|033|SDF|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01302016&advn=33
+atcscc-adv|2016-02-11|022|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02112016&advn=22
+atcscc-adv|2016-02-11|024|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02112016&advn=24
+atcscc-adv|2016-02-11|025|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02112016&advn=25
+atcscc-adv|2016-03-09|043|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03092016&advn=43
+atcscc-adv|2016-03-09|046|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03092016&advn=46
+atcscc-adv|2016-04-12|024|BHM|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04122016&advn=24
+atcscc-adv|2016-04-12|025|BHM|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04122016&advn=25
+atcscc-adv|2016-04-13|024|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04132016&advn=24
+atcscc-adv|2016-04-13|026|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04132016&advn=26
+atcscc-adv|2016-04-13|027|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04132016&advn=27
+atcscc-adv|2016-04-18|011|BHM|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04182016&advn=11
+atcscc-adv|2016-04-18|012|BHM|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04182016&advn=12
+atcscc-adv|2016-05-12|032|BIL|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05122016&advn=32
+atcscc-adv|2016-05-13|029|ONM|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05132016&advn=29
+atcscc-adv|2016-05-16|052|CZY|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05162016&advn=52
+atcscc-adv|2016-05-17|023|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05172016&advn=23
+atcscc-adv|2016-05-17|025|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05172016&advn=25
+atcscc-adv|2016-05-17|026|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05172016&advn=26
+atcscc-adv|2016-06-07|025|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06072016&advn=25
+atcscc-adv|2016-06-07|026|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06072016&advn=26
+atcscc-adv|2016-06-07|028|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06072016&advn=28
+atcscc-adv|2016-06-15|124|CZV|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06152016&advn=124
+atcscc-adv|2016-07-09|136|CZY|GDP|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07092016&advn=136
+atcscc-adv|2016-07-12|027|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07122016&advn=27
+atcscc-adv|2016-07-12|029|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07122016&advn=29
+atcscc-adv|2016-07-12|033|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07122016&advn=33
+atcscc-adv|2016-07-12|033|GDP|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07122016&advn=33
+atcscc-adv|2016-08-10|039|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08102016&advn=39
+atcscc-adv|2016-08-10|041|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08102016&advn=41
+atcscc-adv|2016-08-10|042|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08102016&advn=42
+atcscc-adv|2016-09-21|036|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09212016&advn=36
+atcscc-adv|2016-09-21|039|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09212016&advn=39
+atcscc-adv|2016-09-21|041|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09212016&advn=41
+atcscc-adv|2016-10-12|018|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10122016&advn=18
+atcscc-adv|2016-10-12|020|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10122016&advn=20
+atcscc-adv|2016-10-12|021|EOF|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10122016&advn=21
+atcscc-adv|2016-10-17|036|CZY|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10172016&advn=36
+atcscc-adv|2016-10-17|037|CZY|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10172016&advn=37
+atcscc-adv|2016-10-17|040|CZY|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10172016&advn=40
+atcscc-adv|2016-10-27|009|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10272016&advn=9
+atcscc-adv|2016-10-27|013|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10272016&advn=13
+atcscc-adv|2016-10-27|046|CZY|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10272016&advn=46
+atcscc-adv|2016-10-29|028|CZY|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10292016&advn=28
+atcscc-adv|2016-11-02|024|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11022016&advn=24
+atcscc-adv|2016-11-02|025|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11022016&advn=25
+atcscc-adv|2016-11-02|027|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11022016&advn=27
+atcscc-adv|2016-11-15|026|CTL|GS|issue,airport code corrected to CLT,typing error in the FAA notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11152016&advn=26
+atcscc-adv|2016-12-07|039|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12072016&advn=39
+atcscc-adv|2016-12-07|041|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12072016&advn=41
+atcscc-adv|2016-12-07|042|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12072016&advn=42
+atcscc-adv|2016-12-13|030|CHO|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12132016&advn=30
+atcscc-adv|2016-12-13|031|CHO|GS|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12132016&advn=31
+atcscc-adv|2016-12-13|035|PIT|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12132016&advn=35
+atcscc-adv|2016-12-13|039|PIT|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12132016&advn=39
+atcscc-adv|2017-01-11|039|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01112017&advn=39
+atcscc-adv|2017-01-11|040|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01112017&advn=40
+atcscc-adv|2017-01-11|041|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01112017&advn=41
+atcscc-adv|2017-01-22|148|UAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01222017&advn=148
+atcscc-adv|2017-02-01|038|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02012017&advn=38
+atcscc-adv|2017-02-01|039|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02012017&advn=39
+atcscc-adv|2017-02-01|040|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02012017&advn=40
+atcscc-adv|2017-03-08|055|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03082017&advn=55
+atcscc-adv|2017-03-08|056|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03082017&advn=56
+atcscc-adv|2017-03-08|057|EOF|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03082017&advn=57
+atcscc-adv|2017-04-04|003|CZY|GDP|update,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04042017&advn=3
+atcscc-adv|2017-04-05|040|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04052017&advn=40
+atcscc-adv|2017-04-05|042|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04052017&advn=42
+atcscc-adv|2017-04-05|044|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04052017&advn=44
+atcscc-adv|2017-04-17|060|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04172017&advn=60
+atcscc-adv|2017-04-17|066|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04172017&advn=66
+atcscc-adv|2017-04-17|072|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04172017&advn=72
+atcscc-adv|2017-04-30|022|PDX|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04302017&advn=22
+atcscc-adv|2017-04-30|023|PDX|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04302017&advn=23
+atcscc-adv|2017-05-03|046|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05032017&advn=46
+atcscc-adv|2017-05-03|048|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05032017&advn=48
+atcscc-adv|2017-05-03|049|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05032017&advn=49
+atcscc-adv|2017-06-07|056|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06072017&advn=56
+atcscc-adv|2017-06-07|060|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06072017&advn=60
+atcscc-adv|2017-06-07|061|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06072017&advn=61
+atcscc-adv|2017-07-12|076|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07122017&advn=76
+atcscc-adv|2017-07-12|078|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07122017&advn=78
+atcscc-adv|2017-07-12|082|EOF|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07122017&advn=82
+atcscc-adv|2017-08-03|066|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08032017&advn=66
+atcscc-adv|2017-08-03|068|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08032017&advn=68
+atcscc-adv|2017-08-03|071|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08032017&advn=71
+atcscc-adv|2017-09-06|068|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09062017&advn=68
+atcscc-adv|2017-09-06|070|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09062017&advn=70
+atcscc-adv|2017-09-06|071|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09062017&advn=71
+atcscc-adv|2017-10-11|041|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10112017&advn=41
+atcscc-adv|2017-10-11|042|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10112017&advn=42
+atcscc-adv|2017-10-11|043|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10112017&advn=43
+atcscc-adv|2017-11-08|056|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11082017&advn=56
+atcscc-adv|2017-11-08|057|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11082017&advn=57
+atcscc-adv|2017-11-08|059|EOF|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11082017&advn=59
+atcscc-adv|2017-12-11|027|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12112017&advn=27
+atcscc-adv|2017-12-11|032|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12112017&advn=32
+atcscc-adv|2017-12-11|033|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12112017&advn=33
+atcscc-adv|2017-12-18|002|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12182017&advn=2
+atcscc-adv|2017-12-18|004|DAY|GS|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12182017&advn=4
+atcscc-adv|2017-12-18|010|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12182017&advn=10
+atcscc-adv|2017-12-18|013|DAY|GS|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12182017&advn=13
+atcscc-adv|2018-01-03|064|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01032018&advn=64
+atcscc-adv|2018-01-03|065|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01032018&advn=65
+atcscc-adv|2018-01-03|066|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01032018&advn=66
+atcscc-adv|2018-02-08|054|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02082018&advn=54
+atcscc-adv|2018-02-08|056|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02082018&advn=56
+atcscc-adv|2018-02-08|057|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02082018&advn=57
+atcscc-adv|2018-03-07|050|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03072018&advn=50
+atcscc-adv|2018-03-07|051|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03072018&advn=51
+atcscc-adv|2018-03-07|052|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03072018&advn=52
+atcscc-adv|2018-03-13|082|CZY|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03132018&advn=82
+atcscc-adv|2018-03-14|058|CZY|GDP|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03142018&advn=58
+atcscc-adv|2018-04-11|046|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04112018&advn=46
+atcscc-adv|2018-04-11|049|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04112018&advn=49
+atcscc-adv|2018-04-11|050|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04112018&advn=50
+atcscc-adv|2018-05-09|035|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05092018&advn=35
+atcscc-adv|2018-05-09|037|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05092018&advn=37
+atcscc-adv|2018-05-09|038|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05092018&advn=38
+atcscc-adv|2018-06-05|032|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06052018&advn=32
+atcscc-adv|2018-06-05|034|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06052018&advn=34
+atcscc-adv|2018-06-05|038|EOF|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06052018&advn=38
+atcscc-adv|2018-06-18|105|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06182018&advn=105
+atcscc-adv|2018-06-18|138|AND|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06182018&advn=138
+atcscc-adv|2018-06-19|023|JIA|GS|cancel,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06192018&advn=23
+atcscc-adv|2018-07-18|051|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07182018&advn=51
+atcscc-adv|2018-07-18|052|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07182018&advn=52
+atcscc-adv|2018-07-18|054|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07182018&advn=54
+atcscc-adv|2018-08-14|071|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08142018&advn=71
+atcscc-adv|2018-08-14|078|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08142018&advn=78
+atcscc-adv|2018-08-14|079|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08142018&advn=79
+atcscc-adv|2018-09-18|084|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09182018&advn=84
+atcscc-adv|2018-09-18|086|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09182018&advn=86
+atcscc-adv|2018-09-18|092|EOF|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09182018&advn=92
+atcscc-adv|2018-09-23|027|SLC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09232018&advn=27
+atcscc-adv|2018-09-23|029|SLC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09232018&advn=29
+atcscc-adv|2018-09-23|030|SLC|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09232018&advn=30
+atcscc-adv|2018-09-26|004|DAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09262018&advn=4
+atcscc-adv|2018-09-26|009|DAL|GS|cancel,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09262018&advn=9
+atcscc-adv|2018-10-18|021|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10182018&advn=21
+atcscc-adv|2018-10-18|023|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10182018&advn=23
+atcscc-adv|2018-11-02|048|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11022018&advn=48
+atcscc-adv|2018-11-02|049|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11022018&advn=49
+atcscc-adv|2018-11-02|052|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11022018&advn=52
+atcscc-adv|2018-11-10|023|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11102018&advn=23
+atcscc-adv|2018-11-10|024|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11102018&advn=24
+atcscc-adv|2018-12-06|028|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12062018&advn=28
+atcscc-adv|2018-12-06|029|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12062018&advn=29
+atcscc-adv|2018-12-06|031|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12062018&advn=31
+atcscc-adv|2019-01-22|041|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01222019&advn=41
+atcscc-adv|2019-01-22|043|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01222019&advn=43
+atcscc-adv|2019-01-25|017|RPA|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01252019&advn=17
+atcscc-adv|2019-01-25|019|RPA|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01252019&advn=19
+atcscc-adv|2019-01-25|023|RPA|GS|cancel,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01252019&advn=23
+atcscc-adv|2019-02-11|034|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02112019&advn=34
+atcscc-adv|2019-02-11|035|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02112019&advn=35
+atcscc-adv|2019-02-11|036|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02112019&advn=36
+atcscc-adv|2019-03-04|027|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03042019&advn=27
+atcscc-adv|2019-03-04|028|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03042019&advn=28
+atcscc-adv|2019-03-07|024|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03072019&advn=24
+atcscc-adv|2019-03-07|025|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03072019&advn=25
+atcscc-adv|2019-03-07|027|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03072019&advn=27
+atcscc-adv|2019-03-09|012|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03092019&advn=12
+atcscc-adv|2019-03-09|013|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03092019&advn=13
+atcscc-adv|2019-03-09|014|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03092019&advn=14
+atcscc-adv|2019-03-09|015|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03092019&advn=15
+atcscc-adv|2019-03-14|022|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03142019&advn=22
+atcscc-adv|2019-03-14|023|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03142019&advn=23
+atcscc-adv|2019-03-14|024|EOF|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03142019&advn=24
+atcscc-adv|2019-04-04|055|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04042019&advn=55
+atcscc-adv|2019-04-04|056|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04042019&advn=56
+atcscc-adv|2019-04-11|028|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04112019&advn=28
+atcscc-adv|2019-04-11|030|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04112019&advn=30
+atcscc-adv|2019-04-11|031|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04112019&advn=31
+atcscc-adv|2019-04-15|024|VNY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152019&advn=24
+atcscc-adv|2019-04-15|025|VNY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152019&advn=25
+atcscc-adv|2019-04-15|026|VNY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152019&advn=26
+atcscc-adv|2019-04-15|027|PDX|GDP|issue,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152019&advn=27
+atcscc-adv|2019-04-15|028|PDX|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152019&advn=28
+atcscc-adv|2019-04-15|029|PDX|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152019&advn=29
+atcscc-adv|2019-05-11|022|SFO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05112019&advn=22
+atcscc-adv|2019-05-11|023|SFO|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05112019&advn=23
+atcscc-adv|2019-05-18|131|FFT|GS|cancel,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05182019&advn=131
+atcscc-adv|2019-05-18|147|XXX|GS|cancel,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05182019&advn=147
+atcscc-adv|2019-05-29|042|CZV|GS|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05292019&advn=42
+atcscc-adv|2019-06-17|071|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06172019&advn=71
+atcscc-adv|2019-06-17|074|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06172019&advn=74
+atcscc-adv|2019-07-19|012|UAL|GS|cancel,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192019&advn=12
+atcscc-adv|2019-08-07|058|TUL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072019&advn=58
+atcscc-adv|2019-08-07|060|MCI|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072019&advn=60
+atcscc-adv|2019-08-07|061|TUL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072019&advn=61
+atcscc-adv|2019-08-07|072|BOI|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072019&advn=72
+atcscc-adv|2019-08-07|073|TUL|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072019&advn=73
+atcscc-adv|2019-08-07|074|LIT|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072019&advn=74
+atcscc-adv|2019-08-07|075|MCI|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072019&advn=75
+atcscc-adv|2019-08-07|076|TUL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072019&advn=76
+atcscc-adv|2019-08-07|080|TUL|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072019&advn=80
+atcscc-adv|2019-08-07|084|BOI|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072019&advn=84
+atcscc-adv|2019-08-07|087|BOI|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072019&advn=87
+atcscc-adv|2019-08-07|088|MCI|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08072019&advn=88
+atcscc-adv|2019-08-08|052|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08082019&advn=52
+atcscc-adv|2019-08-08|058|LIT|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08082019&advn=58
+atcscc-adv|2019-08-08|059|TUL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08082019&advn=59
+atcscc-adv|2019-08-08|061|TUL|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08082019&advn=61
+atcscc-adv|2019-08-08|063|TUL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08082019&advn=63
+atcscc-adv|2019-08-08|065|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08082019&advn=65
+atcscc-adv|2019-08-08|066|LIT|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08082019&advn=66
+atcscc-adv|2019-08-08|068|EOC|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08082019&advn=68
+atcscc-adv|2019-08-08|069|LIT|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08082019&advn=69
+atcscc-adv|2019-08-23|042|ERW|GDP|issue,airport code corrected to EWR,typing error in the FAA notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232019&advn=42
+atcscc-adv|2019-09-27|010|GEG|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09272019&advn=10
+atcscc-adv|2019-09-27|011|GEG|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09272019&advn=11
+atcscc-adv|2019-09-27|012|GEG|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09272019&advn=12
+atcscc-adv|2019-09-27|015|GEG|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09272019&advn=15
+atcscc-adv|2019-09-27|016|GEG|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09272019&advn=16
+atcscc-adv|2019-09-27|017|GEG|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09272019&advn=17
+atcscc-adv|2019-09-27|018|GEG|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09272019&advn=18
+atcscc-adv|2019-12-03|052|DAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12032019&advn=52
+atcscc-adv|2020-01-09|028|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01092020&advn=28
+atcscc-adv|2020-01-09|029|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01092020&advn=29
+atcscc-adv|2020-01-09|030|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01092020&advn=30
+atcscc-adv|2020-01-31|014|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312020&advn=14
+atcscc-adv|2020-01-31|016|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312020&advn=16
+atcscc-adv|2020-01-31|036|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312020&advn=36
+atcscc-adv|2020-01-31|037|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312020&advn=37
+atcscc-adv|2020-02-25|037|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02252020&advn=37
+atcscc-adv|2020-02-25|040|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02252020&advn=40
+atcscc-adv|2020-03-12|019|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03122020&advn=19
+atcscc-adv|2020-03-12|020|DAY|GDP|issue,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03122020&advn=20
+atcscc-adv|2020-03-12|022|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03122020&advn=22
+atcscc-adv|2020-03-12|023|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03122020&advn=23
+atcscc-adv|2020-03-12|025|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03122020&advn=25
+atcscc-adv|2020-03-12|026|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03122020&advn=26
+atcscc-adv|2020-03-12|027|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03122020&advn=27
+atcscc-adv|2020-03-12|028|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03122020&advn=28
+atcscc-adv|2020-03-17|012|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03172020&advn=12
+atcscc-adv|2020-03-17|015|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03172020&advn=15
+atcscc-adv|2020-09-30|013|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09302020&advn=13
+atcscc-adv|2020-09-30|016|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09302020&advn=16
+atcscc-adv|2020-09-30|018|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09302020&advn=18
+atcscc-adv|2020-09-30|022|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09302020&advn=22
+atcscc-adv|2020-09-30|026|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09302020&advn=26
+atcscc-adv|2020-09-30|027|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09302020&advn=27
+atcscc-adv|2020-09-30|030|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09302020&advn=30
+atcscc-adv|2020-09-30|034|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09302020&advn=34
+atcscc-adv|2020-09-30|035|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09302020&advn=35
+atcscc-adv|2020-10-30|010|CLE|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10302020&advn=10
+atcscc-adv|2020-10-30|011|CLE|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10302020&advn=11
+atcscc-adv|2021-04-17|010|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04172021&advn=10
+atcscc-adv|2021-04-17|012|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04172021&advn=12
+atcscc-adv|2021-04-17|013|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04172021&advn=13
+atcscc-adv|2021-04-17|014|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04172021&advn=14
+atcscc-adv|2021-05-22|026|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05222021&advn=26
+atcscc-adv|2021-05-22|027|DAY|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05222021&advn=27
+atcscc-adv|2021-06-04|037|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042021&advn=37
+atcscc-adv|2021-06-04|039|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042021&advn=39
+atcscc-adv|2021-06-04|040|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042021&advn=40
+atcscc-adv|2021-06-25|072|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06252021&advn=72
+atcscc-adv|2021-06-25|073|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06252021&advn=73
+atcscc-adv|2021-06-25|074|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06252021&advn=74
+atcscc-adv|2021-07-18|030|UAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07182021&advn=30
+atcscc-adv|2021-07-18|034|UAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07182021&advn=34
+atcscc-adv|2021-07-27|086|SWA|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07272021&advn=86
+atcscc-adv|2021-09-09|058|HTS|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09092021&advn=58
+atcscc-adv|2021-09-09|061|HTS|GS|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09092021&advn=61
+atcscc-adv|2021-09-09|062|HTS|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09092021&advn=62
+atcscc-adv|2021-09-09|064|HTS|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09092021&advn=64
+atcscc-adv|2021-09-09|066|HTS|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09092021&advn=66
+atcscc-adv|2021-09-09|067|HTS|GS|issue,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09092021&advn=67
+atcscc-adv|2021-09-09|068|HTS|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09092021&advn=68
+atcscc-adv|2021-10-05|009|TOL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10052021&advn=9
+atcscc-adv|2021-10-05|015|TOL|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10052021&advn=15
+atcscc-adv|2021-10-05|019|TOL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10052021&advn=19
+atcscc-adv|2021-10-05|020|TOL|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10052021&advn=20
+atcscc-adv|2021-10-05|023|TOL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10052021&advn=23
+atcscc-adv|2021-10-05|024|TOL|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10052021&advn=24
+atcscc-adv|2021-10-14|016|TOL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10142021&advn=16
+atcscc-adv|2021-10-14|018|TOL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10142021&advn=18
+atcscc-adv|2021-10-14|020|TOL|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10142021&advn=20
+atcscc-adv|2021-10-23|037|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10232021&advn=37
+atcscc-adv|2021-10-23|041|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10232021&advn=41
+atcscc-adv|2021-11-09|032|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11092021&advn=32
+atcscc-adv|2021-11-09|040|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11092021&advn=40
+atcscc-adv|2021-11-09|045|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11092021&advn=45
+atcscc-adv|2022-02-23|024|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02232022&advn=24
+atcscc-adv|2022-02-23|025|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02232022&advn=25
+atcscc-adv|2022-02-26|023|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02262022&advn=23
+atcscc-adv|2022-02-26|025|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02262022&advn=25
+atcscc-adv|2022-03-21|033|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03212022&advn=33
+atcscc-adv|2022-03-21|034|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03212022&advn=34
+atcscc-adv|2022-03-21|035|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03212022&advn=35
+atcscc-adv|2022-04-06|015|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04062022&advn=15
+atcscc-adv|2022-04-06|016|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04062022&advn=16
+atcscc-adv|2022-04-28|056|CZY|GDP|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04282022&advn=56
+atcscc-adv|2022-05-05|014|FLG|GS|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052022&advn=14
+atcscc-adv|2022-05-05|015|TUS|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052022&advn=15
+atcscc-adv|2022-05-05|016|FLG|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052022&advn=16
+atcscc-adv|2022-05-05|017|TUS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052022&advn=17
+atcscc-adv|2022-05-05|018|FLG|GS|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052022&advn=18
+atcscc-adv|2022-05-05|019|TUS|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052022&advn=19
+atcscc-adv|2022-05-05|020|FLG|GS|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052022&advn=20
+atcscc-adv|2022-05-05|021|TUS|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05052022&advn=21
+atcscc-adv|2022-05-19|033|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05192022&advn=33
+atcscc-adv|2022-05-19|035|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05192022&advn=35
+atcscc-adv|2022-06-04|059|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042022&advn=59
+atcscc-adv|2022-06-04|061|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042022&advn=61
+atcscc-adv|2022-06-04|062|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06042022&advn=62
+atcscc-adv|2022-06-14|013|UAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06142022&advn=13
+atcscc-adv|2022-08-22|253|UAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08222022&advn=253
+atcscc-adv|2022-08-22|269|UAL|GS|update,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08222022&advn=269
+atcscc-adv|2022-10-04|021|TOL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10042022&advn=21
+atcscc-adv|2022-10-04|022|TOL|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10042022&advn=22
+atcscc-adv|2022-10-12|007|TOL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10122022&advn=7
+atcscc-adv|2022-10-12|008|TOL|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10122022&advn=8
+atcscc-adv|2022-12-06|009|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12062022&advn=9
+atcscc-adv|2022-12-06|010|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12062022&advn=10
+atcscc-adv|2022-12-06|011|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12062022&advn=11
+atcscc-adv|2022-12-06|012|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12062022&advn=12
+atcscc-adv|2022-12-06|013|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12062022&advn=13
+atcscc-adv|2022-12-06|015|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12062022&advn=15
+atcscc-adv|2022-12-06|016|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12062022&advn=16
+atcscc-adv|2022-12-06|017|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12062022&advn=17
+atcscc-adv|2022-12-06|019|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12062022&advn=19
+atcscc-adv|2022-12-06|021|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12062022&advn=21
+atcscc-adv|2022-12-07|012|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12072022&advn=12
+atcscc-adv|2022-12-07|013|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12072022&advn=13
+atcscc-adv|2022-12-07|014|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12072022&advn=14
+atcscc-adv|2022-12-07|015|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12072022&advn=15
+atcscc-adv|2022-12-07|016|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12072022&advn=16
+atcscc-adv|2022-12-07|018|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12072022&advn=18
+atcscc-adv|2022-12-07|019|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12072022&advn=19
+atcscc-adv|2022-12-07|020|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12072022&advn=20
+atcscc-adv|2022-12-07|021|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12072022&advn=21
+atcscc-adv|2023-01-12|032|CZY|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01122023&advn=32
+atcscc-adv|2023-02-01|025|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02012023&advn=25
+atcscc-adv|2023-04-12|013|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04122023&advn=13
+atcscc-adv|2023-04-12|016|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04122023&advn=16
+atcscc-adv|2023-05-18|008|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05182023&advn=8
+atcscc-adv|2023-05-18|009|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05182023&advn=9
+atcscc-adv|2023-05-18|011|DAY|GS|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05182023&advn=11
+atcscc-adv|2023-05-18|012|DAY|GS|issue,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05182023&advn=12
+atcscc-adv|2023-05-18|014|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05182023&advn=14
+atcscc-adv|2023-05-18|016|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05182023&advn=16
+atcscc-adv|2023-06-25|023|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06252023&advn=23
+atcscc-adv|2023-06-25|025|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06252023&advn=25
+atcscc-adv|2023-06-25|027|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06252023&advn=27
+atcscc-adv|2023-06-25|028|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06252023&advn=28
+atcscc-adv|2023-07-02|077|AAY|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07022023&advn=77
+atcscc-adv|2023-07-02|098|AAY|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07022023&advn=98
+atcscc-adv|2023-07-02|099|AAY|GS|cancel,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07022023&advn=99
+atcscc-adv|2023-07-31|002|LAS|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07312023&advn=2
+atcscc-adv|2023-07-31|016|LAS|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07312023&advn=16
+atcscc-adv|2023-10-08|005|UPS|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10082023&advn=5
+atcscc-adv|2023-10-08|007|UPS|GS|cancel,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10082023&advn=7
+atcscc-adv|2023-10-10|010|TOL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10102023&advn=10
+atcscc-adv|2023-10-10|016|TOL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10102023&advn=16
+atcscc-adv|2023-10-10|018|TOL|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10102023&advn=18
+atcscc-adv|2023-10-17|009|TOL|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10172023&advn=9
+atcscc-adv|2023-10-17|010|TOL|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10172023&advn=10
+atcscc-adv|2023-10-30|018|SYR|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10302023&advn=18
+atcscc-adv|2023-10-30|020|BUF|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10302023&advn=20
+atcscc-adv|2023-10-30|021|BUF|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10302023&advn=21
+atcscc-adv|2023-10-30|022|BUF|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10302023&advn=22
+atcscc-adv|2023-11-30|005|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11302023&advn=5
+atcscc-adv|2023-11-30|006|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11302023&advn=6
+atcscc-adv|2023-11-30|007|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11302023&advn=7
+atcscc-adv|2023-11-30|008|DAY|GS|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11302023&advn=8
+atcscc-adv|2023-12-01|006|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12012023&advn=6
+atcscc-adv|2023-12-01|012|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12012023&advn=12
+atcscc-adv|2023-12-01|013|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12012023&advn=13
+atcscc-adv|2023-12-01|014|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12012023&advn=14
+atcscc-adv|2023-12-01|015|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12012023&advn=15
+atcscc-adv|2023-12-01|016|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12012023&advn=16
+atcscc-adv|2023-12-01|017|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12012023&advn=17
+atcscc-adv|2023-12-01|018|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12012023&advn=18
+atcscc-adv|2024-01-04|014|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01042024&advn=14
+atcscc-adv|2024-01-04|015|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01042024&advn=15
+atcscc-adv|2024-01-04|016|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01042024&advn=16
+atcscc-adv|2024-01-04|018|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01042024&advn=18
+atcscc-adv|2024-01-31|006|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312024&advn=6
+atcscc-adv|2024-01-31|007|DAY|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312024&advn=7
+atcscc-adv|2024-03-07|061|SFO|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03072024&advn=61
+atcscc-adv|2024-03-17|005|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03172024&advn=5
+atcscc-adv|2024-03-17|007|CMH|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03172024&advn=7
+atcscc-adv|2024-03-17|009|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03172024&advn=9
+atcscc-adv|2024-03-17|010|CMH|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03172024&advn=10
+atcscc-adv|2024-04-03|011|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04032024&advn=11
+atcscc-adv|2024-04-03|012|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04032024&advn=12
+atcscc-adv|2024-04-03|013|DAY|GS|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04032024&advn=13
+atcscc-adv|2024-04-03|014|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04032024&advn=14
+atcscc-adv|2024-04-03|015|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04032024&advn=15
+atcscc-adv|2024-04-03|017|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04032024&advn=17
+atcscc-adv|2024-04-03|019|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04032024&advn=19
+atcscc-adv|2024-04-03|020|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04032024&advn=20
+atcscc-adv|2024-04-03|021|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04032024&advn=21
+atcscc-adv|2024-04-19|060|CZY|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04192024&advn=60
+atcscc-adv|2024-04-23|005|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04232024&advn=5
+atcscc-adv|2024-04-23|006|DAY|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04232024&advn=6
+atcscc-adv|2024-05-01|016|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05012024&advn=16
+atcscc-adv|2024-05-01|017|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05012024&advn=17
+atcscc-adv|2024-05-01|019|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05012024&advn=19
+atcscc-adv|2024-05-01|021|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05012024&advn=21
+atcscc-adv|2024-05-01|022|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05012024&advn=22
+atcscc-adv|2024-05-01|023|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05012024&advn=23
+atcscc-adv|2024-05-01|025|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05012024&advn=25
+atcscc-adv|2024-05-01|026|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05012024&advn=26
+atcscc-adv|2024-05-01|027|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05012024&advn=27
+atcscc-adv|2024-05-01|029|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05012024&advn=29
+atcscc-adv|2024-05-01|030|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05012024&advn=30
+atcscc-adv|2024-05-29|029|CAK|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05292024&advn=29
+atcscc-adv|2024-05-29|030|CAK|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05292024&advn=30
+atcscc-adv|2024-06-26|133|DAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06262024&advn=133
+atcscc-adv|2024-07-18|216|FFT|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07182024&advn=216
+atcscc-adv|2024-07-18|218|FFT|GS|update,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07182024&advn=218
+atcscc-adv|2024-07-18|225|FFT|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07182024&advn=225
+atcscc-adv|2024-07-19|017|FFT|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=17
+atcscc-adv|2024-07-19|023|FFT|GS|cancel,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=23
+atcscc-adv|2024-07-19|029|AAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=29
+atcscc-adv|2024-07-19|031|AAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=31
+atcscc-adv|2024-07-19|032|DAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=32
+atcscc-adv|2024-07-19|033|AAY|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=33
+atcscc-adv|2024-07-19|034|UAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=34
+atcscc-adv|2024-07-19|036|UAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=36
+atcscc-adv|2024-07-19|038|UAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=38
+atcscc-adv|2024-07-19|039|DAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=39
+atcscc-adv|2024-07-19|040|AAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=40
+atcscc-adv|2024-07-19|041|AAL|GS|cancel,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=41
+atcscc-adv|2024-07-19|042|AAY|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=42
+atcscc-adv|2024-07-19|043|AAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=43
+atcscc-adv|2024-07-19|046|UAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=46
+atcscc-adv|2024-07-19|048|AAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=48
+atcscc-adv|2024-07-19|049|DAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=49
+atcscc-adv|2024-07-19|053|AAL|GS|cancel,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=53
+atcscc-adv|2024-07-19|055|UAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=55
+atcscc-adv|2024-07-19|093|UAL|GS|cancel,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07192024&advn=93
+atcscc-adv|2024-08-06|026|ABQ|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08062024&advn=26
+atcscc-adv|2024-08-06|044|ABQ|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08062024&advn=44
+atcscc-adv|2024-08-18|133|XXX|GS|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08182024&advn=133
+atcscc-adv|2024-09-15|011|MEM|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09152024&advn=11
+atcscc-adv|2024-09-15|012|MEM|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09152024&advn=12
+atcscc-adv|2024-10-08|013|SYR|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10082024&advn=13
+atcscc-adv|2024-10-08|014|SYR|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10082024&advn=14
+atcscc-adv|2024-10-08|017|SYR|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10082024&advn=17
+atcscc-adv|2024-10-08|018|SYR|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10082024&advn=18
+atcscc-adv|2024-10-08|019|SYR|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10082024&advn=19
+atcscc-adv|2024-10-08|020|SYR|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10082024&advn=20
+atcscc-adv|2024-10-15|018|SYR|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10152024&advn=18
+atcscc-adv|2024-10-15|019|SYR|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10152024&advn=19
+atcscc-adv|2024-10-27|010|CMH|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10272024&advn=10
+atcscc-adv|2024-10-27|014|CMH|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10272024&advn=14
+atcscc-adv|2024-11-03|077|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11032024&advn=77
+atcscc-adv|2024-11-03|082|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11032024&advn=82
+atcscc-adv|2025-01-05|038|CMH|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01052025&advn=38
+atcscc-adv|2025-01-05|039|CMH|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01052025&advn=39
+atcscc-adv|2025-02-17|017|CZY|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=02172025&advn=17
+atcscc-adv|2025-03-06|019|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03062025&advn=19
+atcscc-adv|2025-03-06|021|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03062025&advn=21
+atcscc-adv|2025-03-06|022|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03062025&advn=22
+atcscc-adv|2025-03-06|023|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03062025&advn=23
+atcscc-adv|2025-03-21|013|XXX|GS|issue,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03212025&advn=13
+atcscc-adv|2025-04-01|041|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04012025&advn=41
+atcscc-adv|2025-04-01|042|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04012025&advn=42
+atcscc-adv|2025-04-01|043|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04012025&advn=43
+atcscc-adv|2025-04-01|044|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04012025&advn=44
+atcscc-adv|2025-04-01|045|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04012025&advn=45
+atcscc-adv|2025-04-01|046|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04012025&advn=46
+atcscc-adv|2025-04-01|047|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04012025&advn=47
+atcscc-adv|2025-04-08|012|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04082025&advn=12
+atcscc-adv|2025-04-08|013|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04082025&advn=13
+atcscc-adv|2025-04-08|014|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04082025&advn=14
+atcscc-adv|2025-04-08|015|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04082025&advn=15
+atcscc-adv|2025-04-08|016|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04082025&advn=16
+atcscc-adv|2025-04-08|017|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04082025&advn=17
+atcscc-adv|2025-04-15|014|DAY|GDP|issue,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152025&advn=14
+atcscc-adv|2025-04-15|015|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152025&advn=15
+atcscc-adv|2025-04-15|016|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152025&advn=16
+atcscc-adv|2025-04-15|017|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152025&advn=17
+atcscc-adv|2025-04-15|018|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152025&advn=18
+atcscc-adv|2025-04-15|019|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152025&advn=19
+atcscc-adv|2025-04-15|020|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152025&advn=20
+atcscc-adv|2025-04-15|021|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152025&advn=21
+atcscc-adv|2025-04-15|022|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152025&advn=22
+atcscc-adv|2025-04-15|023|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152025&advn=23
+atcscc-adv|2025-04-15|024|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152025&advn=24
+atcscc-adv|2025-04-15|025|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152025&advn=25
+atcscc-adv|2025-04-15|026|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152025&advn=26
+atcscc-adv|2025-04-15|027|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04152025&advn=27
+atcscc-adv|2025-04-22|012|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04222025&advn=12
+atcscc-adv|2025-04-22|014|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04222025&advn=14
+atcscc-adv|2025-04-22|015|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04222025&advn=15
+atcscc-adv|2025-04-22|016|DAY|GS|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04222025&advn=16
+atcscc-adv|2025-04-22|017|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04222025&advn=17
+atcscc-adv|2025-04-22|018|DAY|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04222025&advn=18
+atcscc-adv|2025-04-23|008|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04232025&advn=8
+atcscc-adv|2025-04-23|009|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04232025&advn=9
+atcscc-adv|2025-04-23|010|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04232025&advn=10
+atcscc-adv|2025-04-23|011|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04232025&advn=11
+atcscc-adv|2025-04-23|012|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04232025&advn=12
+atcscc-adv|2025-04-23|013|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04232025&advn=13
+atcscc-adv|2025-04-23|014|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04232025&advn=14
+atcscc-adv|2025-04-23|016|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04232025&advn=16
+atcscc-adv|2025-04-23|017|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04232025&advn=17
+atcscc-adv|2025-04-30|017|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04302025&advn=17
+atcscc-adv|2025-04-30|018|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04302025&advn=18
+atcscc-adv|2025-04-30|020|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04302025&advn=20
+atcscc-adv|2025-04-30|022|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04302025&advn=22
+atcscc-adv|2025-04-30|024|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04302025&advn=24
+atcscc-adv|2025-04-30|025|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04302025&advn=25
+atcscc-adv|2025-04-30|026|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04302025&advn=26
+atcscc-adv|2025-05-06|037|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062025&advn=37
+atcscc-adv|2025-05-06|038|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062025&advn=38
+atcscc-adv|2025-05-06|043|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062025&advn=43
+atcscc-adv|2025-05-06|052|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062025&advn=52
+atcscc-adv|2025-05-06|054|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062025&advn=54
+atcscc-adv|2025-05-06|056|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062025&advn=56
+atcscc-adv|2025-05-06|058|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062025&advn=58
+atcscc-adv|2025-05-06|059|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062025&advn=59
+atcscc-adv|2025-05-06|061|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05062025&advn=61
+atcscc-adv|2025-05-07|027|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05072025&advn=27
+atcscc-adv|2025-05-07|028|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05072025&advn=28
+atcscc-adv|2025-05-07|032|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05072025&advn=32
+atcscc-adv|2025-05-07|034|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05072025&advn=34
+atcscc-adv|2025-05-07|036|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05072025&advn=36
+atcscc-adv|2025-06-10|025|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06102025&advn=25
+atcscc-adv|2025-06-10|027|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06102025&advn=27
+atcscc-adv|2025-06-10|028|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06102025&advn=28
+atcscc-adv|2025-06-10|030|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06102025&advn=30
+atcscc-adv|2025-06-10|033|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06102025&advn=33
+atcscc-adv|2025-06-13|033|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06132025&advn=33
+atcscc-adv|2025-06-13|036|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06132025&advn=36
+atcscc-adv|2025-06-13|037|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06132025&advn=37
+atcscc-adv|2025-06-27|102|JIA|GS|cancel,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06272025&advn=102
+atcscc-adv|2025-07-24|038|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07242025&advn=38
+atcscc-adv|2025-07-24|039|DAY|GS|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07242025&advn=39
+atcscc-adv|2025-07-25|004|UAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07252025&advn=4
+atcscc-adv|2025-07-25|134|DAL|GS|issue,removed,"one airline's own nationwide stop, not an airport program",https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07252025&advn=134
+atcscc-adv|2025-08-23|013|BGR|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232025&advn=13
+atcscc-adv|2025-08-23|014|BGR|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232025&advn=14
+atcscc-adv|2025-08-23|016|BGR|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232025&advn=16
+atcscc-adv|2025-08-23|017|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232025&advn=17
+atcscc-adv|2025-08-23|018|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232025&advn=18
+atcscc-adv|2025-08-23|020|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232025&advn=20
+atcscc-adv|2025-08-23|021|BGR|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232025&advn=21
+atcscc-adv|2025-08-23|024|BGR|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232025&advn=24
+atcscc-adv|2025-08-23|025|BGR|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232025&advn=25
+atcscc-adv|2025-08-23|026|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232025&advn=26
+atcscc-adv|2025-08-23|027|BGR|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232025&advn=27
+atcscc-adv|2025-08-23|028|BGR|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232025&advn=28
+atcscc-adv|2025-08-23|029|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232025&advn=29
+atcscc-adv|2025-08-23|031|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08232025&advn=31
+atcscc-adv|2025-09-06|026|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09062025&advn=26
+atcscc-adv|2025-09-06|027|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09062025&advn=27
+atcscc-adv|2025-09-06|028|EYE|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09062025&advn=28
+atcscc-adv|2025-09-06|029|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09062025&advn=29
+atcscc-adv|2025-09-06|030|EYE|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09062025&advn=30
+atcscc-adv|2025-09-06|031|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09062025&advn=31
+atcscc-adv|2025-09-06|034|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09062025&advn=34
+atcscc-adv|2025-09-06|035|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09062025&advn=35
+atcscc-adv|2025-09-06|036|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09062025&advn=36
+atcscc-adv|2025-09-06|038|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09062025&advn=38
+atcscc-adv|2025-09-06|040|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09062025&advn=40
+atcscc-adv|2025-09-06|042|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09062025&advn=42
+atcscc-adv|2025-09-19|014|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09192025&advn=14
+atcscc-adv|2025-09-19|016|DAY|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09192025&advn=16
+atcscc-adv|2025-09-19|018|CRW|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09192025&advn=18
+atcscc-adv|2025-09-19|019|CRW|GS|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09192025&advn=19
+atcscc-adv|2025-11-30|108|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11302025&advn=108
+atcscc-adv|2025-11-30|109|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11302025&advn=109
+atcscc-adv|2025-11-30|111|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11302025&advn=111
+atcscc-adv|2025-12-24|021|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12242025&advn=21
+atcscc-adv|2025-12-24|022|DAY|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12242025&advn=22
+atcscc-adv|2026-01-06|010|FLO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01062026&advn=10
+atcscc-adv|2026-01-06|016|FLO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01062026&advn=16
+atcscc-adv|2026-01-06|017|FLO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01062026&advn=17
+atcscc-adv|2026-01-06|018|FLO|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01062026&advn=18
+atcscc-adv|2026-01-17|017|FLO|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01172026&advn=17
+atcscc-adv|2026-01-17|018|FLO|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01172026&advn=18
+atcscc-adv|2026-01-31|016|VPS|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312026&advn=16
+atcscc-adv|2026-01-31|018|VPS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312026&advn=18
+atcscc-adv|2026-01-31|019|SAV|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312026&advn=19
+atcscc-adv|2026-01-31|021|VPS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312026&advn=21
+atcscc-adv|2026-01-31|024|VPS|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312026&advn=24
+atcscc-adv|2026-01-31|028|SAV|GS|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312026&advn=28
+atcscc-adv|2026-01-31|031|VPS|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312026&advn=31
+atcscc-adv|2026-01-31|048|CAE|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312026&advn=48
+atcscc-adv|2026-01-31|049|CAE|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312026&advn=49
+atcscc-adv|2026-01-31|058|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312026&advn=58
+atcscc-adv|2026-01-31|059|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=01312026&advn=59
+atcscc-adv|2026-03-20|050|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03202026&advn=50
+atcscc-adv|2026-03-20|052|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=03202026&advn=52
+atcscc-adv|2026-04-14|022|BED|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04142026&advn=22
+atcscc-adv|2026-04-14|026|BED|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04142026&advn=26
+atcscc-adv|2026-04-14|027|BED|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04142026&advn=27
+atcscc-adv|2026-04-14|028|BED|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04142026&advn=28
+atcscc-adv|2026-04-14|030|BED|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=04142026&advn=30
+atcscc-adv|2026-05-20|016|AND|GS|cancel,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=05202026&advn=16
+atcscc-adv|2026-06-03|034|DAY|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06032026&advn=34
+atcscc-adv|2026-06-03|035|DAY|GS|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06032026&advn=35
+atcscc-adv|2026-06-11|135|GDP|GDP|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06112026&advn=135
+atcscc-adv|2026-06-30|011|OKC|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06302026&advn=11
+atcscc-adv|2026-06-30|014|OKC|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=06302026&advn=14
+atcscc-adv|2026-07-09|031|DJT|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07092026&advn=31
+atcscc-adv|2026-07-09|034|DJT|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07092026&advn=34
+atcscc-adv|2026-07-09|035|DJT|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07092026&advn=35
+atcscc-adv|2026-07-21|016|DJT|GS|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07212026&advn=16
+atcscc-adv|2026-07-21|021|DJT|GS|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07212026&advn=21
+atcscc-adv|2026-07-28|141|P93|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07282026&advn=141
+atcscc-adv|2026-07-28|165|P93|GS|issue,removed,not a US airport or not identifiable,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=07282026&advn=165
+atcscc-adv|2026-08-22|108|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08222026&advn=108
+atcscc-adv|2026-08-22|111|DAY|GDP|cancel,removed,same program as an FAA test notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08222026&advn=111
+atcscc-adv|2026-08-27|168|XXX|GS|cancel,removed,airport outside the US,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=08272026&advn=168
+atcscc-adv|2026-09-29|017|BHM|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09292026&advn=17
+atcscc-adv|2026-09-29|018|BHM|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=09292026&advn=18
+atcscc-adv|2026-10-13|025|BHM|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10132026&advn=25
+atcscc-adv|2026-10-13|026|BHM|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10132026&advn=26
+atcscc-adv|2026-10-16|024|BHM|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10162026&advn=24
+atcscc-adv|2026-10-16|026|BHM|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10162026&advn=26
+atcscc-adv|2026-10-27|010|DAY|GDP|proposed,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10272026&advn=10
+atcscc-adv|2026-10-27|011|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10272026&advn=11
+atcscc-adv|2026-10-27|012|DAY|GDP|issue,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10272026&advn=12
+atcscc-adv|2026-10-27|013|DAY|GDP|cancel,removed,FAA test or training notice,https://www.fly.faa.gov/adv/adv_otherdis?adv_date=10272026&advn=13

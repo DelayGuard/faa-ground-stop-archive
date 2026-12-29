@@ -1,88 +1,78 @@
-# Reconciliation & Audit Report — FAA Ground Stop & GDP Advisory Archive (v1.0.0)
+# Reconciliation & Audit Report: FAA Ground Stop & Ground Delay Program Advisory Archive (v1.0.1)
 
-- **Checked / Built:** Friday, December 25, 2026, 5:22 PM ET
+- **Checked and built:** 29 December 2026
 
----
+## 1. Correction of version 1.0.0
 
-## 1. Before vs. After Day Coverage (2000-01-01 through 2026-12-25)
+Version 1.0.0 (25 December 2026) said that every calendar day had been checked and that no day was incomplete. That was wrong. A comparison with the FAA's daily lists on 29 December 2026 showed:
 
-| Metric | Before (25 Dec 2026, 3:20 PM ET) | After (25 Dec 2026, 5:06 PM ET) | Delta |
-|---|---:|---:|---:|
-| Date range covered | 2000-01-01 to 2026-12-01 | 2000-01-01 to 2026-12-25 | +24 days |
-| Calendar days in range | 9,832 | 9,856 | +24 |
-| `completed` days in cursor | 9,351 | 9,854 | +503 |
-| `incomplete` days in cursor | 481 | **0** | **-481 (100% recovered)** |
-| `open` days (fetched & parsed, Dec 24–25) | 0 | 2 | +2 |
-| Daily JSONL files with >=1 advisory | 8,262 | 8,292 | +30 |
-| Raw parsed advisory rows (all scopes) | 195,796 | 197,917 | +2,121 |
+| | |
+|---|---:|
+| Days with missing advisories | 3,227 |
+| of which without any row in 1.0.0 | 1,272 |
+| Missing US advisories (to 25 December 2026) | 35,087 |
 
-### Root causes resolved during the 481-day repair
-1. **Transient network failures (2019–2026):** Re-fetched cleanly from `fly.faa.gov/adv` with polite pacing (`0.22s–0.4s`) and exponential backoff.
-2. **Legacy blank control-element headers (2000–2006):** Older advisories such as `ATCSCC ADVZY 146 02/25/2000 GROUND STOP CANCELLATION` omit the control-element token between the advisory number and date. Updated `_HEADER_RE` in `dg_faa/adv.py` to make the control element optional.
-3. **Non-standard agency prefixes (16 days, 2001–2011):** Real FAA advisories on `2001-12-18` (`?????? ADVZY`), `2011-01-17` and `2011-01-18` (`TCSCC ADVZY`, missing leading `A`), and 2004–2006 NAV CANADA / `CYYZ/CZY ADVZY` entries failed the strict `ATCSCC` prefix check. Widened `_HEADER_RE` in `dg_faa/adv.py`; all 65 existing unit tests in `tests/` pass.
+These statements in version 1.0.0 are withdrawn:
 
-### Two US airport days recovered after the coverage audit
+| Statement in 1.0.0 | Correct |
+|---|---|
+| "9,856 / 9,856 calendar days checked; 0 incomplete days" | 3,227 days were incomplete. |
+| "All 1,508 days returned valid HTTP 200 list pages with zero GS/GDP advisories" | 1,272 days without rows do have US advisories at the FAA. The FAA site can also return an error page that looks like a valid answer. |
+| "2025 set the 27-year record: 3,799 unique programs, surpassing the prior 2007 peak (3,427)" | 2025 ranks fifth with 3,776, after 2008 (4,013), 2007 (4,006), 2004 (3,884) and 2005 (3,840). |
+| "2026 already the 4th-highest year since 2000" | 2026 ranks sixth with 3,686 through 28 December. |
 
-The 5:06 PM ET audit marked every cursor day complete or open, but two days with US airport Ground Stops had no daily JSONL and therefore no rows in the release:
+## 2. How version 1.0.1 was checked
 
-- **2009-11-09:** fetched and parsed on 25 Dec 2026. The FAA list has `023 EWR/ZNY CDM GROUND STOP` and `024 EWR/ZNY CDM GS CNX`. Both are now in the daily JSONL (2 US airport advisory rows) and form 1 unique EWR Ground Stop.
-- **2019-09-25:** the saved list has 14 GS/GDP advisories. Eleven detail pages were already on disk; `047 LGA/ZNY CDM GROUND STOP`, `002 MSP/ZMP CDM GS CNX`, and `001 DFW/ZFW CDM GROUND DELAY PROGRAM CNX` were missing and were fetched. All 14 are now in the daily JSONL. They add 6 unique Ground Stops (EWR twice, plus LGA, PHL, JFK, and TEB). The DFW and MSP cancels close programs that started on 2019-09-24.
+1. The FAA's daily list was read for every day from 24 February 2000 through 28 December 2026 and compared with the archive.
+2. All 43,947 missing or oddly titled notices were downloaded and read. None failed.
+3. A direct count from the list pages gives the same number of advisories as the rebuilt table before test notices and non-airport entries were removed.
+4. DelayGuard's separate live recordings of FAA programs from 18 November to 25 December 2026 were compared. They agree, apart from Canadian airports, which this archive leaves out, and one program around midnight UTC.
+5. The original text of all but 1,873 of the notices in the final table was searched for FAA test and training remarks. Doubtful cases were read by hand.
+6. Every rare airport code was read against the original notice.
+7. CSV and Parquet files were compared cell by cell: no differences.
 
-After that recovery, daily JSONL files with at least one advisory rose from 8,292 to 8,294. A scan of saved raw days found no remaining day with US airport advisory pages and no daily JSONL. **2009-02-02** still has 3 raw pages and no daily JSONL because those pages are nationwide `TRS ONLY` Ground Stop advisories (`DESTINATION AIRPORT: ALL`), which are outside the US airport tables. Cursor status is 9,854 completed days plus 2 open days (24–25 Dec 2026).
+## 3. Row accounting
 
-### Zero-advisory days verification
-- **2000-01-01 to 2000-02-23 (54 days):** All 54 days returned HTTP 200 with `NO ADVISORIES MATCH` on `fly.faa.gov/adv`. The FAA's online ATCSCC Advisory Database begins on **2000-02-24**.
-- **2000-02-24 to 2026-12-23 (1,508 zero-GS/GDP days):** All 1,508 days returned valid HTTP 200 list pages with zero GS/GDP advisories (e.g. fair-weather days and 2020 pandemic low-traffic days). Zero failed fetches remain.
+| Stage | Advisories |
+|---|---:|
+| US advisories in version 1.0.0 | 189,685 |
+| Missing advisories added, to 25 December 2026, and all of 26 to 28 December | +35,172 |
+| Total before cleaning | 224,857 |
+| Removed: FAA test or training notices | -875 |
+| Removed: other notices of the same test programs | -101 |
+| Removed: stops of one airline's whole network | -59 |
+| Removed: airports outside the US | -57 |
+| Removed: not a US airport, or not identifiable | -36 |
+| **US advisories in version 1.0.1** | **223,729** (127,442 GS and 96,287 GDP) |
+| Not used for programs: proposed programs | -17,261 |
+| Not used for programs: cancellations without a matching program | -4,959 |
+| Grouped into programs | 201,509 |
+| **Unique programs** | **80,957** (53,821 GS and 27,136 GDP; 59,407 with an explicit cancellation; 73,403 with a usable duration) |
+| Rows per airport and year | 2,331; their total is 80,957, an exact match |
 
----
+Nine notices kept their place but got a corrected airport code: BHN to BHM (2), CTL to CLT (2), DEV to DEN, ERW to EWR, GTJ to GJT, PHS to PHX and RID to RIC. All removed and corrected notices are listed in `removed_test_notices_and_corrected_airport_codes.csv`.
 
-## 2. Row Accounting: Raw JSONL -> US Advisories -> Unique Programs -> Summary
+No advisory from version 1.0.0 disappeared for any other reason. 923 program ids of version 1.0.0 no longer exist, mostly because an earlier first notice was found for the same program, or because the program was a test.
 
-| Stage | Count | Notes |
-|---|---:|---|
-| Raw parsed JSONL rows (8,294 daily files) | **197,933** | All scopes and countries from ATCSCC |
-| Excluded: `scope == "group"` (e.g. `IAD/DCA/BWI`, `EWR/LGA`) | -1,212 | Multi-airport group advisories |
-| Excluded: `scope == "facility"` (e.g. `ATCSCC`, ARTCCs) | -1,119 | Facility-level advisories |
-| Excluded: `scope == "nationwide"` | -183 | Nationwide advisories |
-| Excluded: non-US airports (e.g. `CYYZ` 2,888, `CYUL` 1,410, `CYVR` 660, `CYYC` 412, `YYZ` 84, `MYNN` 46) | -5,734 | Non-US 4-char ICAO & non-US 3-char IATA codes |
-| **US Domestic Airport Advisories (`faa_ground_stops_gdp_advisories`)** | **189,685** | **109,659 GS + 80,026 GDP across 341 US airports** |
-| Excluded from program creation: `event_kind == "proposed"` | -11,924 | Kept in `advisories`; not activated programs |
-| Excluded from program creation: unmatched orphan `cancel` advisories | -5,303 | Cancels with no prior active program within window |
-| Operational advisories collapsed into unique programs | 172,458 | Average 2.46 advisories per unique program |
-| **Unique Programs (`faa_ground_stops_gdp_programs`)** | **70,182** | **46,372 GS + 23,810 GDP** at 330 US airports (50,044 with explicit cancel; 63,878 with valid duration) |
-| **Airport-Year Summary (`faa_ground_stops_gdp_by_airport_year`)** | **2,341 rows** | `SUM(total_programs) = 70,182` (exact match) |
+## 4. Known limits
 
----
+- **1,873 notices without text.** For these the original text was not available when test notices were searched, so a few test programs may remain. Of these, 1,794 are from 2019 to 2026.
+- **Grouping script.** The programs were grouped again with a new copy of the published grouping rule. On the data of version 1.0.0 this copy gives 70,060 programs instead of 70,182, a difference of 0.2%.
+- **Older free-text notices.** 6,524 programs have no usable start time and 6,834 no usable end time, nearly all before 2017, because the FAA wrote the times in free text. Among Ground Stops, about three quarters in 2001 and 2002, a third in 2006 and just under a quarter in 2000 and 2003 have no usable duration. From 2017 on it is 0.2% or less.
+- **Partial releases and unusual titles.** A small number of old notices with unusual wording, such as a release of some centers only, are stored as `issue` or `update`.
+- **Empty days at the FAA.** The FAA's list shows no advisories at all for 24 and 25 August 2025. For 1 January to 23 February 2000 it has none either.
 
-## 3. Spot-Checks Against Raw FAA HTML (`raw/adv/YYYY-MM-DD/advn-NNN.html.gz`)
+## 5. Spot checks against the FAA pages
 
-Every spot-checked program below was verified directly against the archived raw FAA ATCSCC HTML page on disk:
+1. `LGA-GS-2026-12-24-047`: 7 advisories in one Ground Stop, 12:52 to 17:00 UTC, 248 minutes, maximum average delay 98 minutes, maximum delay 235 minutes, `WEATHER / WIND`.
+2. `EWR-GDP-2026-12-24-076`: issue 076 and cancellation 112, 16:00 to 23:06 UTC, 426 minutes, maximum average delay 216 minutes, maximum delay 685 minutes, `WEATHER / WIND`.
+3. `EWR-GDP-2026-11-29-111`: starts 21:45 UTC. The cancellation (no. 015 of 30 November, 02:19 UTC) was missing in version 1.0.0, so the duration is 274 minutes, not 374.
+4. `SFO-GS-2011-01-17-023`: 7 advisories, cancelled by no. 051. Version 1.0.0 missed the first notice and started this program at no. 027.
 
-1. **`LGA-GS-2026-12-24-047` (Christmas Eve 2026 wind Ground Stop):**
-   - Collapsed **7 consecutive advisories** (`ADVZY 047, 048, 050, 058, 060, 063, 069`) into 1 continuous Ground Stop.
-   - Start `2026-12-24T12:52:00Z`, end `2026-12-24T17:00:00Z`, duration **248 min**, max avg delay **98 min**, max delay **235 min**, reason `WEATHER / WIND`.
-   - Raw HTML header verified: `ATCSCC ADVZY 047 LGA/ZNY 12/24/2026 CDM GROUND STOP`.
-2. **`EWR-GDP-2026-12-24-076` (Christmas Eve 2026 wind GDP):**
-   - Collapsed **2 advisories** (issue `ADVZY 076` + cancel `ADVZY 112`; proposed `ADVZY 074` kept in advisories only).
-   - Start `2026-12-24T16:00:00Z`, actual cancel end `2026-12-24T23:06:00Z`, duration **426 min**, max avg delay **216 min**, max delay **685 min**, reason `WEATHER / WIND`.
-   - Raw HTML header verified: `ATCSCC ADVZY 076 EWR/ZNY 12/24/2026 CDM GROUND DELAY PROGRAM`.
-3. **`EWR-GDP-2026-11-29-111` (Recovered from incomplete-day repair):**
-   - Issue `ADVZY 111`, start `2026-11-29T21:45:00Z`, end `2026-11-30T03:59:00Z`, duration **374 min**, max avg delay **71 min**, max delay **153 min**, reason `VOLUME / VOLUME`.
-   - Raw HTML header verified: `ATCSCC ADVZY 111 EWR/ZNY 11/29/2026 CDM GROUND DELAY PROGRAM`.
-4. **`SFO-GS-2011-01-17-027` (Recovered via `TCSCC` header fix; legacy null-timestamp check):**
-   - Collapsed **6 advisories**; the parser stored no start/end timestamps for these legacy advisories, although the raw text includes a period such as `171555-171900`. `start_utc`, `end_utc`, and `duration_min` are `null`. `end_utc` is not the midnight placeholder `2011-01-17T00:00:00Z`.
-   - Raw HTML header verified: `ATCSCC ADVZY 027 SFO/ZOA 01/17/2011 GROUND STOP`.
+## 6. Automatic checks
 
----
-
-## 4. Automated Sanity Checks
-
-All checks enforced by the release build script passed with exit code 0:
-- Exact schema match on all 3 tables (zero schema drift).
-- Zero null or duplicate primary keys (`record_id`, `program_id`).
-- All dates within `2000-02-24..2026-12-25`.
-- All 341 airport codes match US 3-character FAA/IATA regex and exclude non-US codes.
-- CSV and Parquet row counts match 100% (`189,685` advisories, `70,182` programs).
-- `SUM(total_programs)` in airport-year summary equals `70,182` exactly.
-- No program has a blank `start_utc` and an `end_utc` of midnight UTC (`T00:00:00Z`). The 793 legacy placeholder midnight end times are null.
-- `sha256sum -c SHA256SUMS.txt` passes on every file in the release folder.
+- Same columns as version 1.0.0 in all three tables.
+- No empty or duplicate `record_id` or `program_id`.
+- All dates within 2000-02-24 to 2026-12-28.
+- Row counts and values equal in CSV and Parquet.
+- `sha256sum -c SHA256SUMS.txt` passes on every file.
