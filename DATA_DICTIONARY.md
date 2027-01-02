@@ -1,21 +1,21 @@
-# Data Dictionary: FAA Ground Stop & Ground Delay Program Advisory Archive (v1.0.1)
+# Data Dictionary: FAA Ground Stop & Ground Delay Program Advisory Archive (v1.1.0)
 
-- **Coverage:** 2000-02-24 through 2026-12-28 (US airports only; 295 unique 3-character FAA/IATA airport codes in the advisories table; 293 in the program tables)
+- **Coverage:** 2000-02-24 through 2026-12-31 (US airports only; 295 unique 3-character FAA/IATA airport codes in the advisories table; 293 in the program tables)
 - **Source:** Public FAA Air Traffic Control System Command Center (ATCSCC) Advisory Database (`https://www.fly.faa.gov/adv/adv_list`)
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 - **Creator:** Matt van Arnhem, DelayGuard (`info@delayguard.ai`)
-- **Checked / Built:** 29 December 2026
+- **Checked / Built:** 2 January 2027
 
 ---
 
 ## 1. `faa_ground_stop_and_delay_program_advisories_2000_2026.csv` / `.parquet`
 
-One row per parsed US domestic airport-level Ground Stop (`GS`) or Ground Delay Program (`GDP`) advisory (223,729 rows). Includes `proposed` planning advisories as well as `issue`, `update`, `extension`, and `cancel` advisories. **Do not count rows in this table as unique events** — use `faa_ground_stops_and_ground_delay_programs_2000_2026` for event counts.
+One row per parsed US domestic airport-level Ground Stop (`GS`) or Ground Delay Program (`GDP`) advisory (223,782 rows). Includes `proposed` planning advisories as well as `issue`, `update`, `extension`, and `cancel` advisories. **Do not count rows in this table as unique events** — use `faa_ground_stops_and_ground_delay_programs_2000_2026` for event counts.
 
 | Column | Type | Unit / Format | Null handling & notes |
 |---|---|---|---|
 | `record_id` | string | `atcscc-adv\|YYYY-MM-DD\|NNN\|APT\|TYPE\|KIND` | Primary key; never null, unique. |
-| `advisory_date` | date | `YYYY-MM-DD` (UTC) | Database listing date on `fly.faa.gov/adv`. Never null. |
+| `advisory_date` | date | `YYYY-MM-DD` (UTC) | Database listing date on `fly.faa.gov/adv`. Never null. One row is dated 2027-01-01: the cancellation that ends `LAS-GDP-2026-12-31-100`. |
 | `advisory_number` | string | 3-digit zero-padded (`001`–`999`) | Daily sequence number assigned by ATCSCC. |
 | `advisory_ref` | string | Free text | Header reference, e.g. `ATCSCC ADVZY 076 EWR/ZNY 12/24/2026`. |
 | `airport` | string | 3-char US FAA/IATA code | Uppercase US airport code (e.g. `EWR`, `LGA`, `ORD`, `SFO`, `TEB`). Never null. |
@@ -38,7 +38,7 @@ One row per parsed US domestic airport-level Ground Stop (`GS`) or Ground Delay 
 
 ## 2. `faa_ground_stops_and_ground_delay_programs_2000_2026.csv` / `.parquet`
 
-One row per deduplicated unique Ground Stop or Ground Delay Program at a US domestic airport (80,957 rows: 53,821 GS, 27,136 GDP).
+One row per deduplicated unique Ground Stop or Ground Delay Program at a US domestic airport (80,976 rows: 53,830 GS, 27,146 GDP).
 
 | Column | Type | Unit / Format | Null handling & notes |
 |---|---|---|---|
@@ -60,7 +60,7 @@ One row per deduplicated unique Ground Stop or Ground Delay Program at a US dome
 
 ## 3. `faa_ground_stops_and_delay_programs_by_airport_and_year_2000_2026.csv`
 
-Summary table (2,331 rows) aggregating unique programs from `faa_ground_stops_and_ground_delay_programs_2000_2026` by calendar year and US airport.
+Summary table (2,332 rows) aggregating unique programs from `faa_ground_stops_and_ground_delay_programs_2000_2026` by calendar year and US airport.
 
 | Column | Type | Unit / Format | Null handling & notes |
 |---|---|---|---|
@@ -68,7 +68,7 @@ Summary table (2,331 rows) aggregating unique programs from `faa_ground_stops_an
 | `airport` | string | 3-char US FAA/IATA code | Uppercase US airport code. |
 | `gs_programs` | integer (Int64) | Count | Unique Ground Stop programs at this airport in this year. |
 | `gdp_programs` | integer (Int64) | Count | Unique Ground Delay Programs at this airport in this year. |
-| `total_programs` | integer (Int64) | Count | `gs_programs + gdp_programs`. Sums across all rows to 80,957 (exact match to the programs table). |
+| `total_programs` | integer (Int64) | Count | `gs_programs + gdp_programs`. Sums across all rows to 80,976 (exact match to the programs table). |
 | `top_reason` | string | Uppercase text | Most frequently cited non-null `reason` for programs at this airport in this year (null if no program had a reason). |
 
 ---
@@ -76,12 +76,12 @@ Summary table (2,331 rows) aggregating unique programs from `faa_ground_stops_an
 ## Deduplication & Scope Rules
 
 1. **US domestic airports only:** Retains `scope == "airport"` rows whose `airport` is a 3-character US FAA/IATA code (`^[A-Z0-9]{3}$`), excluding non-US airports (e.g. `CYYZ`, `CYUL`, `CYVR`, `CYYC`, `YYZ`, `MYNN`) and non-airport facility/group/nationwide rows.
-2. **Proposed advisories kept separate:** `event_kind == "proposed"` advisories (17,261 rows) are preserved in `advisories` for transparency but excluded from `programs`, because a proposed GDP/GS may never be activated.
+2. **Proposed advisories kept separate:** `event_kind == "proposed"` advisories (17,273 rows) are preserved in `advisories` for transparency but excluded from `programs`, because a proposed GDP/GS may never be activated.
 3. **Chronological program grouping per `(airport, program_type)`:**
    - Operational advisories (`issue`, `update`, `extension`, `cancel`) are ordered chronologically by `sent_utc` (falling back to `effective_start_utc`, `start_utc`, then `advisory_date`).
    - An `issue`, `update`, or `extension` **continues** the active program if its timestamp is `<= active.planned_end_utc + 30 minutes` (or, if `planned_end_utc` is null, within 4 hours for `GS` / 8 hours for `GDP` of the previous advisory). Otherwise it closes the prior program and starts a new one.
    - A `cancel` advisory closes the active program if it arrives within 4 hours of the active program's `planned_end_utc` (or last advisory timestamp), setting `end_utc` to the cancellation effective time (`cancel.start_utc`, else `cancel.sent_utc`). Unmatched orphan cancels (4,959 rows) are counted in `RECONCILIATION.md` and do not fabricate synthetic programs.
-4. **FAA test and training notices are left out** (new in 1.0.1), together with the other notices of the same test program. Stops of one airline's whole network and entries that are not a US airport are left out too.
+4. **FAA test and training notices are left out** (since 1.0.1), together with the other notices of the same test program. Stops of one airline's whole network and entries that are not a US airport are left out too.
 
 ---
 

@@ -2,23 +2,23 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "FAA Ground Stop & Ground Delay Program Advisory Archive (2000-2026)"
-version: "1.0.1"
-date-released: "2026-12-29"
+version: "1.1.0"
+date-released: "2027-01-02"
 repository-code: "https://github.com/DelayGuard/faa-ground-stop-archive"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25643611"
     description: "Concept DOI, always the newest version"
   - type: doi
-    value: "10.5281/zenodo.25771332"
-    description: "DOI of version 1.0.1"
+    value: "10.5281/zenodo.25894891"
+    description: "DOI of version 1.1.0"
 license: CC-BY-4.0
 url: "https://www.delayguard.ai"
 abstract: >-
   US domestic airport Ground Stop and Ground Delay Program advisories, and deduplicated
-  unique programs, parsed from the public FAA ATCSCC Advisory Database from 24 February 2000 to 28 December 2026.
-  This version replaces version 1.0.0, which missed 35,087 advisories.
-  Release: https://github.com/DelayGuard/faa-ground-stop-archive/releases/tag/v1.0.1
+  unique programs, parsed from the public FAA ATCSCC Advisory Database from 24 February 2000 to 31 December 2026.
+  This version completes the year 2026 and replaces version 1.0.1, which ran to 28 December 2026.
+  Release: https://github.com/DelayGuard/faa-ground-stop-archive/releases/tag/v1.1.0
 keywords: ["FAA", "ground stop", "ground delay program", "GDP", "ATCSCC", "US flight delays", "aviation", "airports", "DelayGuard"]
 authors:
   - family-names: "van Arnhem"

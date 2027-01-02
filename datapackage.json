@@ -2,8 +2,8 @@
   "profile": "tabular-data-package",
   "name": "faa-ground-stop-and-ground-delay-program-archive",
   "title": "FAA Ground Stop & Ground Delay Program Advisory Archive (2000-2026)",
-  "version": "1.0.1",
-  "description": "US airport Ground Stop (GS) and Ground Delay Program (GDP) advisories and deduplicated unique programs parsed from the public FAA ATCSCC Advisory Database (2000-02-24 through 2026-12-28). Compiled by DelayGuard. Version 1.0.1 replaces 1.0.0, which was incomplete.",
+  "version": "1.1.0",
+  "description": "US airport Ground Stop (GS) and Ground Delay Program (GDP) advisories and deduplicated unique programs parsed from the public FAA ATCSCC Advisory Database (2000-02-24 through 2026-12-31). Compiled by DelayGuard. Version 1.1.0 completes the year 2026 and replaces 1.0.1.",
   "homepage": "https://www.delayguard.ai/data",
   "licenses": [
     {
@@ -39,7 +39,7 @@
   ],
   "temporal": {
     "start": "2000-02-24",
-    "end": "2026-12-28"
+    "end": "2026-12-31"
   },
   "resources": [
     {
@@ -48,8 +48,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 9569567,
-      "rowCount": 80957,
+      "bytes": 9571859,
+      "rowCount": 80976,
       "schema": {
         "primaryKey": "program_id",
         "fields": [
@@ -119,8 +119,8 @@
       "path": "faa_ground_stops_and_ground_delay_programs_2000_2026.parquet",
       "format": "parquet",
       "mediatype": "application/vnd.apache.parquet",
-      "bytes": 1949484,
-      "rowCount": 80957
+      "bytes": 1951024,
+      "rowCount": 80976
     },
     {
       "name": "faa_ground_stop_and_delay_program_advisories_2000_2026",
@@ -128,8 +128,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 68450095,
-      "rowCount": 223729,
+      "bytes": 68466861,
+      "rowCount": 223782,
       "schema": {
         "primaryKey": "record_id",
         "fields": [
@@ -233,8 +233,8 @@
       "path": "faa_ground_stop_and_delay_program_advisories_2000_2026.parquet",
       "format": "parquet",
       "mediatype": "application/vnd.apache.parquet",
-      "bytes": 7754676,
-      "rowCount": 223729
+      "bytes": 7750282,
+      "rowCount": 223782
     },
     {
       "name": "faa_ground_stops_and_delay_programs_by_airport_and_year_2000_2026",
@@ -242,8 +242,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 86075,
-      "rowCount": 2331,
+      "bytes": 86109,
+      "rowCount": 2332,
       "schema": {
         "primaryKey": [
           "year",
